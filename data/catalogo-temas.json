@@ -305,7 +305,7 @@
     "eixo": "Geografia das Indústrias",
     "tema": "Revoluções industriais",
     "subtema": "Características e consequências das revoluções industriais",
-    "habilidade_bncc": null,
+    "habilidade_bncc": "EM13CHS401",
     "nivel_conteudo": "Y10",
     "bncc_conferida": false
   },
@@ -315,7 +315,7 @@
     "eixo": "Geografia das Indústrias",
     "tema": "Fases do capitalismo",
     "subtema": "Capitalismo comercial, industrial, financeiro e global",
-    "habilidade_bncc": null,
+    "habilidade_bncc": "EM13CHS401",
     "nivel_conteudo": "Y10",
     "bncc_conferida": false
   },
@@ -325,7 +325,7 @@
     "eixo": "Geografia das Indústrias",
     "tema": "Organização da produção",
     "subtema": "Taylorismo, fordismo, toyotismo e volvismo",
-    "habilidade_bncc": null,
+    "habilidade_bncc": "EM13CHS401",
     "nivel_conteudo": "Y10",
     "bncc_conferida": false
   }

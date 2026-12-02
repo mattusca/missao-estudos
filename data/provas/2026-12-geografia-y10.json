@@ -14,8 +14,8 @@
   "bimestre": "4",
   "contexto": "prova",
   "criado_em": "2026-12-02",
-  "origem": "Roteiro de estudos de Geografia do 2º semestre (Geografia Urbana: nomenclatura, problemas sociais e ambientais; Geografia das Indústrias: revoluções industriais, fases do capitalismo, organização da produção) e apostilas de urbanização e industrialização da escola. Estímulos escritos para esta atividade.",
-  "observacao": "Perfil y10: 5 alternativas (A–E) e questões abertas com resposta-modelo e autoavaliação local (não vão à planilha). Cada sessão sorteia 4 questões fechadas por missão e aplica a aberta no fim.",
+  "origem": "Roteiro de estudos de Geografia do 2º semestre (Geografia Urbana: nomenclatura, problemas sociais e ambientais; Geografia das Indústrias: revoluções industriais, fases do capitalismo, organização da produção) e apostilas de urbanização e industrialização da escola. Estímulos escritos para esta atividade. Capítulo Indústria conferido com o caderno da aluna (taylorismo e fordismo) e com a BNCC do Ensino Médio, habilidade EM13CHS401 (a conferir com a professora).",
+  "observacao": "Perfil y10: 5 alternativas (A–E) e questões abertas com resposta-modelo e autoavaliação local (não vão à planilha). Capítulos Cidades e Indústria: cada missão sorteia questões fechadas e aplica a aberta no fim. Misturar tudo: 12 questões intercaladas, sem aula, para as revisões espaçadas.",
   "capitulos": [
     {
       "capitulo_id": "cap-cidades",
@@ -25,6 +25,26 @@
       "recuperacao": {
         "pergunta": "Sem olhar nada: qual pista separa favelização de gentrificação?",
         "referencia": "O sentido do movimento das pessoas. Na favelização, quem não pode pagar ocupa terreno sem infraestrutura, em geral em área de risco. Na gentrificação, a área popular valoriza e os moradores de baixa renda saem."
+      }
+    },
+    {
+      "capitulo_id": "cap-industria",
+      "titulo": "Indústria",
+      "funcao": "Aula, ferramenta e desafios de Geografia das Indústrias: revoluções, fases do capitalismo e formas de produção.",
+      "contexto": "prova",
+      "recuperacao": {
+        "pergunta": "Sem olhar nada: qual é a diferença entre o estoque do fordismo e o do toyotismo, e por quê?",
+        "referencia": "No fordismo o estoque é grande, porque se produz em massa para vender depois. No toyotismo é mínimo (just in time), porque se produz conforme a demanda."
+      }
+    },
+    {
+      "capitulo_id": "cap-mistura",
+      "titulo": "Misturar tudo",
+      "funcao": "Recuperar os critérios de cidade e de indústria com os temas misturados, sem aula antes.",
+      "contexto": "revisao_espacada",
+      "recuperacao": {
+        "pergunta": "Ligue um tema de indústria a um de cidade numa frase só.",
+        "referencia": "Exemplo: a Primeira Revolução Industrial acelerou o êxodo rural, e as cidades operárias cresceram sem infraestrutura, com moradias precárias e poluição."
       }
     }
   ],
@@ -1001,6 +1021,765 @@
           ],
           "modelo": "Em Vila Serena, o lixo vai para um <b>lixão</b>: fica num <b>terreno aberto ao lado do córrego</b>, sem cobertura nem proteção do solo. Por isso, o chorume escorre para o córrego, cuja <b>água ficou escura</b>, e as queimadas poluem o ar. Em Campo Alto, o destino é um <b>aterro sanitário</b>. Como o lixo fica <b>sobre uma manta impermeável</b> e o chorume é levado à estação de tratamento, esse líquido não alcança o solo nem os rios. Como consequência, os córregos e a água subterrânea ficam protegidos, e a análise dos poços permite perceber um vazamento a tempo.",
           "comentario": "Repare na estrutura: classificar as duas cidades, citar a pista do texto e explicar como um elemento do aterro produz a vantagem. Dizer só que o aterro sanitário \"é melhor para o meio ambiente\" fica no tema, mas não explica a vantagem: no máximo 25%, e pode zerar. Chamar Campo Alto de aterro controlado é o erro mais provável: ali há manta e tratamento do chorume, e é isso que protege a água."
+        }
+      ]
+    },
+    {
+      "missao_id": "revolucoes",
+      "capitulo_id": "cap-industria",
+      "icone": "⚙️",
+      "titulo": "Que revolução é essa?",
+      "subtitulo": "As três revoluções industriais",
+      "eixo": "Geografia das Indústrias",
+      "tema_id": "GEO.IND.REV",
+      "subtema": "Características e consequências das revoluções industriais",
+      "habilidade_bncc": "EM13CHS401",
+      "ferramenta": "investigar",
+      "sorteio": {
+        "dificuldades": [
+          1,
+          2,
+          3
+        ]
+      },
+      "regra": "<b>1ª (Inglaterra, séc. XVIII):</b> vapor e carvão; tecidos e ferro.<br><b>2ª (a partir de ~1870):</b> eletricidade, petróleo e aço; linha de montagem.<br><b>3ª (desde meados do séc. XX):</b> informática, robótica e telecomunicações.<br>Depois de achar a revolução, procure a <b>consequência</b>: cidade, trabalho ou relação entre países.",
+      "aula": {
+        "corpo": "<p>Todas as revoluções industriais trazem máquinas e fábricas, por isso se confundem. A pista que decide é a <b>energia e a tecnologia central</b>. Depois vem a pergunta da prova: que <b>consequência</b> cada uma deixou?</p><div class=\"lesson-box\"><strong>1ª Revolução: vapor e carvão</strong>Começou na Inglaterra, na segunda metade do século XVIII. Máquina a vapor movida a carvão mineral, indústria têxtil e siderurgia; depois, trens e navios a vapor. Consequências: cidades industriais crescendo depressa e sem infraestrutura, êxodo rural, surgimento do operariado (proletariado) com jornadas longas e trabalho infantil, fumaça de carvão.</div><div class=\"lesson-box\"><strong>2ª Revolução: eletricidade, petróleo e aço</strong>A partir de cerca de 1870, chega aos Estados Unidos, à Alemanha, à França e ao Japão. Eletricidade, petróleo e motor a combustão, aço e química. Consequências: linha de montagem e produção em massa, grandes empresas dominando o mercado, potências disputando matérias-primas e mercados na África e na Ásia (imperialismo).</div><div class=\"lesson-box\"><strong>3ª Revolução: técnico-científico-informacional</strong>Desde meados do século XX, ganhando força nos anos 1970: informática, microeletrônica, robótica, telecomunicações e biotecnologia. Ciência e informação viram parte da produção. Consequências: automação e desemprego estrutural, exigência de mais qualificação, produção espalhada pelo mundo, tecnopolos e globalização.</div><h3>Hora de decidir · Que revolução é essa?</h3>",
+        "fechamento": "<div class=\"lesson-box\"><strong>A pergunta que decide:</strong> qual energia e qual tecnologia movem a cena? Vapor e carvão: 1ª. Eletricidade, petróleo, aço e esteira: 2ª. Computador, robô e rede: 3ª. Uma revolução não apaga a anterior: elas se somam. Na discursiva, depois de nomear, dê uma consequência no espaço.</div>"
+      },
+      "dados": {
+        "instrucao": "Leia a cena, ache a energia e a tecnologia e escolha a revolução.",
+        "exemplos": [
+          {
+            "contexto": "Inglaterra, 1830: dezenas de chaminés soltam fumaça escura de carvão. Nas tecelagens, os teares são movidos por máquinas a vapor, e famílias recém-chegadas do campo vivem em casas apertadas perto das fábricas.",
+            "pergunta": "Qual revolução industrial a cena mostra?",
+            "alternativas": [
+              "Primeira",
+              "Segunda",
+              "Terceira"
+            ],
+            "correta": 0,
+            "explicacao": "Vapor, carvão e tecelagem: Primeira Revolução. As famílias vindas do campo mostram uma consequência, o êxodo rural e o crescimento rápido das cidades."
+          },
+          {
+            "contexto": "Estados Unidos, 1925: uma esteira elétrica leva o chassi de carro em carro; cada operário aperta os mesmos parafusos o dia inteiro. O aço vem de usinas próximas, e os carros rodam com gasolina.",
+            "pergunta": "Qual revolução industrial a cena mostra?",
+            "alternativas": [
+              "Primeira",
+              "Segunda",
+              "Terceira"
+            ],
+            "correta": 1,
+            "explicacao": "Eletricidade, aço, petróleo e linha de montagem: Segunda Revolução, com produção em massa."
+          },
+          {
+            "contexto": "Hoje, numa fábrica de celulares: braços robóticos soldam as peças, um programa decide a produção do dia a partir das vendas pela internet, e engenheiros em três países trabalham no mesmo projeto.",
+            "pergunta": "Qual revolução industrial a cena mostra?",
+            "alternativas": [
+              "Primeira",
+              "Segunda",
+              "Terceira"
+            ],
+            "correta": 2,
+            "explicacao": "Robótica, informática e telecomunicações: Terceira Revolução, a técnico-científico-informacional. A produção espalhada por vários países é uma consequência dela."
+          }
+        ]
+      },
+      "questoes": [
+        {
+          "questao_id": "GEO.IND.REV.Q1",
+          "enunciado": "Uma fábrica do fim do século XVIII usa teares movidos por máquina a vapor, que queima carvão mineral. Ela é característica de qual período?",
+          "figura": null,
+          "alternativas": [
+            "Primeira Revolução Industrial",
+            "Segunda Revolução Industrial",
+            "Terceira Revolução Industrial",
+            "capitalismo financeiro",
+            "Revolução Verde no campo"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Olhe a fonte de energia: vapor e carvão.",
+          "explicacao": "Vapor, carvão e indústria têxtil marcam a Primeira Revolução Industrial, iniciada na Inglaterra. Eletricidade e petróleo são da Segunda; informática e robótica, da Terceira."
+        },
+        {
+          "questao_id": "GEO.IND.REV.Q2",
+          "enunciado": "Alemanha, 1890: usinas elétricas abastecem fábricas de corantes e de aço, e os primeiros automóveis rodam com derivados de petróleo. A cena pertence a qual período?",
+          "figura": null,
+          "alternativas": [
+            "a Segunda Revolução Industrial",
+            "a Primeira Revolução Industrial",
+            "a Revolução Técnico-Científico-Informacional",
+            "o capitalismo comercial",
+            "a Revolução Verde no campo"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Quais fontes de energia aparecem na cena? Ainda é vapor e carvão?",
+          "explicacao": "Eletricidade, química (corantes), aço e petróleo são as inovações da Segunda Revolução Industrial, a partir de cerca de 1870. A Primeira usava vapor e carvão; a Terceira é a da informática e da robótica."
+        },
+        {
+          "questao_id": "GEO.IND.REV.Q3",
+          "enunciado": "Por que a Terceira Revolução Industrial também é chamada de técnico-científico-informacional?",
+          "figura": null,
+          "alternativas": [
+            "Porque ciência, tecnologia e informação passam a fazer parte da própria produção, com informática, robótica e telecomunicações.",
+            "Porque foi a primeira a usar máquinas no lugar de ferramentas manuais.",
+            "Porque usou o petróleo e a eletricidade como principais fontes de energia.",
+            "Porque acabou com o trabalho humano nas fábricas do mundo todo.",
+            "Porque foi a primeira a aplicar a ciência à indústria, com a química e a eletricidade."
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Leia o nome em partes: técnico, científico, informacional.",
+          "explicacao": "O nome diz que ciência e informação viraram parte da produção: pesquisa, informática, robôs e redes. Máquinas no lugar de ferramentas é a Primeira; petróleo e eletricidade, a Segunda. O trabalho humano diminuiu em muitas funções, mas não acabou. Química e eletricidade aplicadas à indústria já marcavam a Segunda Revolução."
+        },
+        {
+          "questao_id": "GEO.IND.REV.Q4",
+          "enunciado": "Um viajante descreve uma cidade inglesa em 1825: <i>\"Ruas estreitas, sem esgoto, casas superlotadas; crianças de oito anos saem antes do amanhecer para trabalhar doze horas nas fiações.\"</i> Que consequência da industrialização o relato mostra?",
+          "figura": null,
+          "alternativas": [
+            "Urbanização acelerada e sem infraestrutura, com exploração do trabalho operário, inclusive infantil.",
+            "Desemprego estrutural causado pela automação das fábricas.",
+            "Expansão do imperialismo europeu sobre a África e a Ásia.",
+            "Esvaziamento das cidades, com a volta das famílias ao campo.",
+            "Melhora imediata das condições de vida, com salários altos e jornadas curtas."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Separe o que o texto diz sobre a cidade e o que diz sobre o trabalho.",
+          "explicacao": "É a Primeira Revolução Industrial, e o relato junta duas consequências dela: cidade crescendo sem esgoto e casas superlotadas, e operários, inclusive crianças, em jornadas longas. Automação é da Terceira; imperialismo é ligado à Segunda e não aparece no texto."
+        },
+        {
+          "questao_id": "GEO.IND.REV.Q5",
+          "enunciado": "Uma montadora troca 300 operários da linha de pintura por robôs comandados por computador. Os que ficam precisam saber programar e operar as máquinas. Que consequência a situação mostra, e de qual revolução industrial?",
+          "figura": null,
+          "alternativas": [
+            "Automação da Terceira Revolução, com desemprego estrutural e exigência de mais qualificação.",
+            "Êxodo rural da Primeira Revolução, com operários vindos do campo para a cidade.",
+            "Surgimento da linha de montagem e da produção em massa, da Segunda Revolução.",
+            "Trabalho infantil da Primeira Revolução, por causa dos salários baixos.",
+            "Volta ao trabalho artesanal, com cada operário fazendo o produto inteiro."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "O que aconteceu com os 300, e o que se exige de quem ficou?",
+          "explicacao": "Robôs no lugar de operários é automação; a vaga que some e não volta é o desemprego estrutural; quem fica precisa de mais qualificação. Linha de montagem é da Segunda Revolução; êxodo rural e trabalho infantil marcam a Primeira."
+        },
+        {
+          "questao_id": "GEO.IND.REV.Q6",
+          "enunciado": "No fim do século XIX, potências europeias dividiram entre si quase toda a África na Conferência de Berlim (1884–1885). Como essa partilha se liga à Segunda Revolução Industrial?",
+          "figura": null,
+          "alternativas": [
+            "As indústrias precisavam de matérias-primas, como borracha, algodão e minérios, e de novos mercados consumidores.",
+            "As potências buscavam ouro e prata para acumular metais, como mandava o mercantilismo.",
+            "A partilha foi feita para industrializar a África e torná-la exportadora de máquinas.",
+            "A Terceira Revolução já exigia minérios para computadores e celulares.",
+            "As potências queriam fugir da concorrência das empresas transnacionais."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Pense no que as novas indústrias consumiam e para quem vendiam.",
+          "explicacao": "A Segunda Revolução multiplicou a produção: as indústrias precisavam de matérias-primas e de mercados, e as potências os buscaram na África e na Ásia (imperialismo). Acumular metais era a lógica do mercantilismo, séculos antes; computadores e transnacionais são muito posteriores.",
+          "passos": [
+            "O que a indústria da Segunda Revolução produzia em grande quantidade?",
+            "Do que ela precisava para continuar produzindo, e para quem vender?",
+            "Onde as potências foram buscar isso?"
+          ]
+        },
+        {
+          "questao_id": "GEO.IND.REV.Q7",
+          "enunciado": "Ordene as cenas da mais antiga para a mais recente:<br>I. Uma esteira elétrica move carros numa fábrica de automóveis.<br>II. Um tear a vapor trabalha numa tecelagem inglesa.<br>III. Robôs montam placas de computador numa fábrica asiática.",
+          "figura": null,
+          "alternativas": [
+            "II, I, III",
+            "I, II, III",
+            "II, III, I",
+            "III, I, II",
+            "I, III, II"
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Primeiro diga a tecnologia de cada cena; depois ponha as revoluções em ordem.",
+          "explicacao": "Tear a vapor (II) é da Primeira; esteira elétrica (I), da Segunda; robôs e computadores (III), da Terceira. Ordem: II, I, III.",
+          "passos": [
+            "Identifique a tecnologia de cada cena.",
+            "Ligue cada tecnologia a uma revolução.",
+            "Ordene as revoluções no tempo."
+          ]
+        },
+        {
+          "questao_id": "GEO.IND.REV.Q8",
+          "enunciado": "Hoje, num mesmo país, há usinas siderúrgicas, montadoras com esteiras e centros de pesquisa em robótica. O que isso mostra sobre as revoluções industriais?",
+          "figura": null,
+          "alternativas": [
+            "Uma revolução não apaga a anterior: técnicas de períodos diferentes convivem, e a mais recente se soma às antigas.",
+            "O país ainda está na Segunda Revolução, porque usa aço e esteiras.",
+            "A Terceira Revolução só começa num país quando todas as siderúrgicas fecham.",
+            "As três revoluções começaram ao mesmo tempo nesse país.",
+            "Siderurgia e robótica pertencem à mesma revolução industrial."
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Uma técnica nova obriga a abandonar todas as antigas?",
+          "explicacao": "As revoluções se somam: o aço da Segunda continua sendo produzido num país que já usa robótica, da Terceira. Classificar o país por uma técnica só, ou achar que uma revolução precisa apagar a outra, é o erro comum."
+        },
+        {
+          "questao_id": "GEO.IND.REV.A1",
+          "tipo": "aberta",
+          "enunciado": "Leia:<br><i>\"Entre 1800 e 1850, uma cidade industrial inglesa quadruplicou de população. As fábricas de tecido, movidas a vapor, funcionavam até catorze horas por dia, e famílias inteiras, crianças incluídas, trabalhavam nelas. Os bairros operários cresceram sem esgoto, e a fumaça do carvão escurecia o céu.\"</i><br><b>Identifique a revolução industrial do texto, cite duas características dela e explique duas consequências, uma para a cidade e outra para os trabalhadores.</b>",
+          "figura": null,
+          "dificuldade": 2,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Separe o texto em três partes: técnica, cidade e trabalho.",
+          "passos": [
+            "Conceito: qual revolução é essa?",
+            "Características: que técnica e que energia o texto mostra?",
+            "Consequência na cidade: o que aconteceu com a população e os bairros?",
+            "Consequência no trabalho: como eram as jornadas e quem trabalhava?"
+          ],
+          "checklist": [
+            "Nomeei a Primeira Revolução Industrial.",
+            "Citei duas características (máquina a vapor, carvão mineral, indústria têxtil, Inglaterra).",
+            "Expliquei uma consequência para a cidade (crescimento rápido, êxodo rural, bairros sem infraestrutura, poluição).",
+            "Expliquei uma consequência para os trabalhadores (jornadas longas, trabalho infantil, surgimento do operariado).",
+            "Usei elementos do texto como evidência e liguei causa e consequência com conectivos."
+          ],
+          "modelo": "O texto descreve a <b>Primeira Revolução Industrial</b>, iniciada na Inglaterra no século XVIII. Duas características aparecem: a <b>máquina a vapor</b>, movida a <b>carvão mineral</b>, e a <b>indústria têxtil</b>. Para a cidade, a consequência foi uma <b>urbanização acelerada</b>: famílias saíram do campo para trabalhar nas fábricas (êxodo rural), e a população quadruplicou mais depressa do que a cidade conseguia oferecer esgoto e moradia, por isso surgiram bairros operários insalubres e poluídos. Para os trabalhadores, surgiu o <b>operariado</b> assalariado, submetido a jornadas de até catorze horas e ao trabalho infantil, já que as leis de proteção ao trabalho eram poucas e mal fiscalizadas.",
+          "comentario": "Repare na estrutura: nome, duas características e duas consequências, cada uma ligada a uma frase do texto. Citar só \"tecnologia\" ou \"máquinas\" é vago: diga qual máquina e qual energia. Consequência precisa dizer o que mudou e para quem."
+        }
+      ]
+    },
+    {
+      "missao_id": "capitalismo",
+      "capitulo_id": "cap-industria",
+      "icone": "💰",
+      "titulo": "De onde vem o lucro?",
+      "subtitulo": "Capitalismo comercial, industrial, financeiro e global",
+      "eixo": "Geografia das Indústrias",
+      "tema_id": "GEO.IND.CAP",
+      "subtema": "Capitalismo comercial, industrial, financeiro e global",
+      "habilidade_bncc": "EM13CHS401",
+      "ferramenta": "investigar",
+      "sorteio": {
+        "dificuldades": [
+          1,
+          2,
+          3
+        ]
+      },
+      "regra": "<b>Comercial (séc. XV–XVIII):</b> lucro no comércio; colônias, metais, mercantilismo.<br><b>Industrial (séc. XVIII–XIX):</b> lucro na produção das fábricas; livre concorrência.<br><b>Financeiro (fim do séc. XIX–meados do XX):</b> bancos e indústrias unidos; monopólios.<br><b>Global (a partir dos anos 1970, acelerando nos 1990):</b> transnacionais e capitais em rede pelo mundo.",
+      "aula": {
+        "corpo": "<p>As quatro fases se confundem porque todas buscam lucro. Duas perguntas separam: <b>de onde vem o lucro</b> e <b>quem domina a economia</b>.</p><div class=\"lesson-box\"><strong>Comercial: comprar barato, vender caro</strong>Do século XV ao XVIII, com as Grandes Navegações. O lucro vinha do comércio de especiarias, açúcar, metais e pessoas escravizadas. O mercantilismo guiava os Estados: acumular ouro e prata (metalismo), vender mais do que comprar (balança comercial favorável) e impor o pacto colonial, em que a colônia só comerciava com a metrópole. Consequência: a Europa acumulou o capital que depois financiaria as fábricas.</div><div class=\"lesson-box\"><strong>Industrial: lucro na fábrica</strong>Com a Primeira Revolução Industrial, nos séculos XVIII e XIX. O lucro passa a vir da produção nas fábricas, com trabalho assalariado. O liberalismo econômico (Adam Smith) defendia pouca interferência do Estado e livre concorrência entre muitas empresas. Consequências: urbanização, operariado e Inglaterra como \"oficina do mundo\".</div><div class=\"lesson-box\"><strong>Financeiro: bancos e indústrias juntos</strong>Do fim do século XIX a meados do XX, com a Segunda Revolução. A concorrência elimina os mais fracos, as empresas se fundem e se associam a grandes bancos, formando monopólios e oligopólios. Consequências: imperialismo sobre a África e a Ásia e, depois da crise de 1929, Estados intervindo mais na economia.</div><div class=\"lesson-box\"><strong>Global: a produção em rede</strong>A partir dos anos 1970, acelerando nos anos 1990, com a Terceira Revolução. Empresas transnacionais espalham etapas da produção por vários países, atrás de mão de obra barata, incentivos e mercados; capitais circulam pelas bolsas em segundos; o neoliberalismo defende privatização e abertura comercial. Consequências: mais comércio mundial, mas também desigualdade e crises que se espalham depressa, como a de 2008.</div><h3>Hora de decidir · De onde vem o lucro?</h3>",
+        "fechamento": "<div class=\"lesson-box\"><strong>A pergunta que decide:</strong> de onde vem o lucro e quem manda? Comerciante e metrópole: comercial. Dono da fábrica em livre concorrência: industrial. Banco unido à indústria, em monopólio: financeiro. Transnacional e capital em rede pelo mundo: global. Na discursiva, diga a fase, uma característica e uma consequência.</div>"
+      },
+      "dados": {
+        "instrucao": "Leia a cena, pergunte de onde vem o lucro e quem manda, e escolha a fase.",
+        "exemplos": [
+          {
+            "contexto": "Século XVII: a Coroa portuguesa proíbe a colônia de comerciar com outros países. O açúcar só pode ser vendido a comerciantes do reino, que o revendem na Europa com grande lucro.",
+            "pergunta": "Qual fase do capitalismo a cena mostra?",
+            "alternativas": [
+              "Comercial",
+              "Industrial",
+              "Financeiro"
+            ],
+            "correta": 0,
+            "explicacao": "O lucro está na revenda, e a metrópole controla o comércio da colônia: pacto colonial, capitalismo comercial."
+          },
+          {
+            "contexto": "1901: um banqueiro compra várias siderúrgicas americanas e as junta numa só empresa, que passa a controlar a maior parte do aço do país.",
+            "pergunta": "Qual fase do capitalismo a cena mostra?",
+            "alternativas": [
+              "Industrial",
+              "Financeiro",
+              "Global"
+            ],
+            "correta": 1,
+            "explicacao": "Banco unido à indústria e uma empresa dominando o mercado: capitalismo financeiro (monopolista). Não é global, porque a cena se passa dentro de um país."
+          },
+          {
+            "contexto": "Hoje: um tênis é desenhado nos Estados Unidos, fabricado no Vietnã com borracha da Indonésia e vendido em 150 países. As ações da empresa são negociadas em segundos em bolsas de vários continentes.",
+            "pergunta": "Qual fase do capitalismo a cena mostra?",
+            "alternativas": [
+              "Financeiro",
+              "Comercial",
+              "Global"
+            ],
+            "correta": 2,
+            "explicacao": "Produção espalhada por vários países e capital circulando em rede: capitalismo global (informacional)."
+          }
+        ]
+      },
+      "questoes": [
+        {
+          "questao_id": "GEO.IND.CAP.Q1",
+          "enunciado": "Metalismo, balança comercial favorável e pacto colonial são práticas de qual fase?",
+          "figura": null,
+          "alternativas": [
+            "capitalismo comercial",
+            "capitalismo industrial",
+            "capitalismo financeiro",
+            "capitalismo global",
+            "economia feudal"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Essas práticas falam de comércio e de colônias.",
+          "explicacao": "São as práticas do mercantilismo, a política do capitalismo comercial (séculos XV a XVIII). A fase industrial é marcada pelo liberalismo; a financeira, pelos monopólios."
+        },
+        {
+          "questao_id": "GEO.IND.CAP.Q2",
+          "enunciado": "Inglaterra, 1840: o dono de uma fiação enriquece pagando salários aos operários e vendendo os tecidos que eles produzem. De onde vem o lucro, e qual é a fase?",
+          "figura": null,
+          "alternativas": [
+            "Capitalismo industrial: da produção na fábrica, com trabalho assalariado.",
+            "Capitalismo comercial: da revenda de produtos coloniais, protegida pelo pacto colonial.",
+            "Capitalismo financeiro: da fusão do banco com a indústria, em monopólio.",
+            "Capitalismo global: da circulação de capitais pelas bolsas do mundo.",
+            "Capitalismo comercial: da troca de tecidos por metais preciosos com as colônias."
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "O que o dono faz para ganhar dinheiro: revende, produz ou empresta?",
+          "explicacao": "O lucro sai do que os operários assalariados produzem na fábrica: capitalismo industrial. Revenda colonial é a fase comercial; fusão com bancos, a financeira; capitais em rede, a global."
+        },
+        {
+          "questao_id": "GEO.IND.CAP.Q3",
+          "enunciado": "Um celular é projetado na Califórnia e montado na China com chips de Taiwan, e as ações da fabricante mudam de dono em segundos em bolsas de três continentes. Essa organização caracteriza:",
+          "figura": null,
+          "alternativas": [
+            "o capitalismo global",
+            "o capitalismo comercial",
+            "o capitalismo industrial",
+            "o capitalismo financeiro",
+            "a Primeira Revolução Industrial"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Quantos países participam, e em quanto tempo o dinheiro circula?",
+          "explicacao": "Produção espalhada por vários países e capital circulando em segundos são marcas do capitalismo global (informacional), apoiado na Terceira Revolução Industrial."
+        },
+        {
+          "questao_id": "GEO.IND.CAP.Q4",
+          "enunciado": "Em 1776, Adam Smith defendeu que o Estado interferisse pouco na economia e deixasse as empresas concorrerem livremente. Essa ideia combina com qual fase, e por quê?",
+          "figura": null,
+          "alternativas": [
+            "Capitalismo industrial: muitas fábricas competiam, e o liberalismo defendia a livre concorrência.",
+            "Capitalismo comercial: o Estado controlava o comércio pelo pacto colonial.",
+            "Capitalismo financeiro: os monopólios precisavam de liberdade para eliminar a concorrência.",
+            "Capitalismo global: a ideia surgiu com as transnacionais dos anos 1990.",
+            "Capitalismo comercial: as metrópoles deixavam as colônias comerciar livremente com qualquer país."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Compare a ideia de Smith com o papel do Estado em cada fase.",
+          "explicacao": "Livre concorrência e pouca interferência do Estado são o liberalismo, base do capitalismo industrial. O mercantilismo da fase comercial era o oposto: Estado controlando o comércio. Monopólio é o fim da livre concorrência, não a sua defesa.",
+          "passos": [
+            "O que Smith defende sobre o Estado?",
+            "Em que fase o Estado controlava o comércio, e em qual se afastou?",
+            "Qual fase tinha muitas empresas competindo?"
+          ]
+        },
+        {
+          "questao_id": "GEO.IND.CAP.Q5",
+          "enunciado": "No início do século XX, três empresas passam a controlar quase todo o petróleo de um país, com dinheiro de grandes bancos. Que fase isso mostra, e qual a consequência para os consumidores?",
+          "figura": null,
+          "alternativas": [
+            "Financeiro: com pouca concorrência, as empresas podem controlar os preços.",
+            "Industrial: a livre concorrência entre muitas empresas faz os preços caírem.",
+            "Comercial: o pacto colonial obriga o país a comprar só da metrópole.",
+            "Global: as transnacionais dividem a produção entre vários países.",
+            "Financeiro: a concorrência aumenta, e os preços despencam."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Poucas empresas dominando o mercado: o que acontece com a concorrência?",
+          "explicacao": "Bancos financiando poucas empresas que dominam um setor é o capitalismo financeiro (monopolista). Com pouca concorrência, quem domina pode impor preços. Livre concorrência com muitas empresas é a fase industrial."
+        },
+        {
+          "questao_id": "GEO.IND.CAP.Q6",
+          "enunciado": "Por que o capitalismo comercial costuma ser visto como uma preparação para o capitalismo industrial?",
+          "figura": null,
+          "alternativas": [
+            "O lucro do comércio colonial acumulou capital na Europa, que depois financiou fábricas e máquinas.",
+            "As colônias americanas já tinham fábricas a vapor que serviram de modelo para a Inglaterra.",
+            "O pacto colonial obrigava as metrópoles a industrializar as colônias.",
+            "Os bancos da fase comercial já controlavam monopólios industriais na Europa.",
+            "O mercantilismo acabou com o trabalho assalariado, o que barateou a indústria."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Fábrica e máquina custam caro. De onde veio o dinheiro?",
+          "explicacao": "O comércio colonial e o mercantilismo concentraram riqueza na Europa (acumulação de capital), que financiou a industrialização. O pacto colonial fazia o contrário: impedia as colônias de produzir manufaturas."
+        },
+        {
+          "questao_id": "GEO.IND.CAP.Q7",
+          "enunciado": "Uma fábrica de automóveis fecha no interior de um país rico e reabre no Sudeste Asiático, onde salários e impostos são mais baixos. O dono é um fundo de investimento com sede em outro continente. Que fase explica a mudança, e que consequência ela traz para a cidade que perdeu a fábrica?",
+          "figura": null,
+          "alternativas": [
+            "Global: a transnacional busca custos menores no mundo todo, e a cidade de origem perde empregos industriais.",
+            "Financeiro: o fundo forma um monopólio, e a cidade passa a pagar mais caro pelos carros.",
+            "Industrial: a livre concorrência obriga a fábrica a mudar, e a cidade ganha novas indústrias.",
+            "Comercial: a fábrica vira entreposto de troca, e a cidade passa a exportar matérias-primas.",
+            "Global: a fábrica muda para fugir da automação, e a cidade ganha empregos com robôs."
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Responda em duas partes: por que a fábrica mudou de país, e o que ficou para trás.",
+          "explicacao": "Mudar a produção de país atrás de salários e impostos menores, com dono em outro continente, é a lógica do capitalismo global. A cidade de origem perde empregos industriais. A última alternativa acerta a fase, mas erra o motivo e a consequência.",
+          "passos": [
+            "Por que a fábrica escolheu o Sudeste Asiático?",
+            "Quem é o dono, e onde ele está?",
+            "O que acontece com quem trabalhava na fábrica antiga?"
+          ]
+        },
+        {
+          "questao_id": "GEO.IND.CAP.Q8",
+          "enunciado": "Em 2008, a quebra de um grande banco nos Estados Unidos derrubou bolsas na Europa e na Ásia em poucos dias, e fábricas no Brasil reduziram a produção. Que característica do capitalismo global explica essa velocidade?",
+          "figura": null,
+          "alternativas": [
+            "A integração dos mercados financeiros em rede, que espalha capitais, e também crises, pelo mundo quase em tempo real.",
+            "O pacto colonial, que ainda obriga os países a comerciar só com os Estados Unidos.",
+            "A livre concorrência entre pequenas empresas, típica do capitalismo industrial.",
+            "O isolamento das economias nacionais, que impede a crise de passar de um país a outro.",
+            "A fusão de bancos e indústrias dentro de um só país, sem ligação com o exterior."
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Como uma crise num país chega em dias a outro continente?",
+          "explicacao": "No capitalismo global, bancos, bolsas e empresas estão ligados em rede. O dinheiro circula em segundos e, com ele, a crise. Uma economia isolada não seria contaminada tão depressa."
+        },
+        {
+          "questao_id": "GEO.IND.CAP.A1",
+          "tipo": "aberta",
+          "enunciado": "Compare o <b>capitalismo comercial</b> com o <b>capitalismo global</b>. Para cada um, diga <b>de onde vem o principal lucro</b>, <b>quem domina a economia</b> e <b>uma consequência no espaço mundial</b>.",
+          "figura": null,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Monte uma tabela no rascunho: duas colunas (comercial, global) e três linhas (lucro, quem domina, consequência).",
+          "passos": [
+            "Comercial: de onde vinha o lucro, e quem mandava?",
+            "Global: de onde vem o lucro, e quem manda?",
+            "Uma consequência espacial de cada uma.",
+            "Feche com uma frase que compare as duas."
+          ],
+          "checklist": [
+            "Situei as duas fases no tempo (séc. XV–XVIII e a partir dos anos 1970).",
+            "Comercial: lucro no comércio, metrópoles e comerciantes dominando, mercantilismo e pacto colonial.",
+            "Global: lucro na produção e nas finanças em rede, transnacionais e mercado financeiro dominando.",
+            "Dei uma consequência espacial para cada fase (colonização e acumulação na Europa; produção espalhada e desigualdade entre países).",
+            "Fiz uma comparação explícita, com conectivos (enquanto, já, por outro lado)."
+          ],
+          "modelo": "No <b>capitalismo comercial</b> (séculos XV a XVIII), o lucro vinha do <b>comércio</b>: comprar barato nas colônias e vender caro na Europa. Dominavam as metrópoles e os grandes comerciantes, guiados pelo mercantilismo e pelo pacto colonial. A consequência foi a <b>colonização da América</b> e a acumulação de riqueza na Europa, que depois financiou a indústria. Já no <b>capitalismo global</b> (a partir dos anos 1970, acelerando nos anos 1990), o lucro vem da produção espalhada em rede e das <b>finanças</b>, e dominam as <b>empresas transnacionais</b> e o mercado financeiro. Por isso as fábricas se deslocam para países com mão de obra mais barata, e crises como a de 2008 se espalham depressa. Enquanto na fase comercial o controle partia da metrópole sobre a colônia, na global ele está nas empresas e nos fluxos de capital, que atravessam fronteiras.",
+          "comentario": "A comparação precisa aparecer na resposta: escrever duas descrições separadas, sem ligar uma à outra, perde pontos. \"Globalização\" sozinha é vaga: diga o que circula (mercadorias, capitais, informações) e quem controla."
+        }
+      ]
+    },
+    {
+      "missao_id": "producao",
+      "capitulo_id": "cap-industria",
+      "icone": "🏭",
+      "titulo": "Como a fábrica trabalha?",
+      "subtitulo": "Taylorismo, fordismo, toyotismo e volvismo",
+      "eixo": "Geografia das Indústrias",
+      "tema_id": "GEO.IND.ORG",
+      "subtema": "Taylorismo, fordismo, toyotismo e volvismo",
+      "habilidade_bncc": "EM13CHS401",
+      "ferramenta": "investigar",
+      "sorteio": {
+        "dificuldades": [
+          1,
+          2,
+          3
+        ]
+      },
+      "regra": "Pergunte: <b>quem dita o ritmo</b>, <b>como é o estoque</b> e <b>o que o trabalhador faz</b>.<br><b>Taylorismo:</b> organização racional; gerente planeja, operário executa.<br><b>Fordismo:</b> esteira; produção em massa; grandes estoques.<br><b>Toyotismo:</b> just in time; estoque mínimo; trabalhador polivalente.<br><b>Volvismo:</b> grupos montam o produto inteiro, com autonomia.",
+      "aula": {
+        "corpo": "<p>As quatro formas de produção mudam a fábrica de jeitos parecidos. Três perguntas separam: <b>quem dita o ritmo</b>, <b>como é o estoque</b> e <b>o que o trabalhador faz</b>.</p><div class=\"lesson-box\"><strong>Taylorismo: a administração científica</strong>Frederick Taylor, Estados Unidos, virada do século XIX para o XX. Organização racional do trabalho: cronometrar tempos e movimentos, estudar a fadiga humana e dividir a produção em tarefas simples. Surge o gerente, que planeja, enquanto o operário só executa; prêmios para os mais produtivos. Consequência: aumento da produtividade.</div><div class=\"lesson-box\"><strong>Fordismo: a esteira</strong>Henry Ford, 1913, linha de montagem do Modelo T. A esteira rolante leva a peça ao operário, que repete o mesmo gesto: é ela que dita o ritmo. Produção em massa de produtos padronizados, com grandes estoques. Em 1914, Ford adotou a jornada de 8 horas (8 × 8 × 8: trabalho, lazer, descanso) e salários melhores. Consequências: mais produtividade e o surgimento do consumo em massa nos Estados Unidos, mas trabalho monótono.</div><div class=\"lesson-box\"><strong>Toyotismo: produzir o que foi vendido</strong>Toyota, Japão, depois da Segunda Guerra; espalha-se pelo mundo após a crise dos anos 1970. Just in time: produzir na quantidade e na hora em que há demanda, com estoque mínimo. Produção flexível, em modelos variados. Trabalhador polivalente, que opera várias máquinas, trabalha em equipe e controla a qualidade (qualidade total). Muitas etapas são terceirizadas.</div><div class=\"lesson-box\"><strong>Volvismo: o grupo decide</strong>Volvo, Suécia, anos 1970 (fábrica de Kalmar, 1974). Em vez da esteira, grupos semiautônomos montam o carro, ou grandes partes dele, e decidem como dividir as tarefas e o ritmo. Trabalho mais variado e qualificado, com participação dos sindicatos. Custava mais caro e se espalhou pouco.</div><h3>Hora de decidir · Como a fábrica trabalha?</h3>",
+        "fechamento": "<div class=\"lesson-box\"><strong>A pergunta que decide:</strong> cronômetro e gerente: taylorismo. Esteira, massa e estoque grande: fordismo. Estoque mínimo, demanda e polivalência: toyotismo. Grupo com autonomia montando o todo: volvismo. O fordismo aplica as ideias de Taylor; toyotismo e volvismo são respostas ao modelo da esteira.</div>"
+      },
+      "dados": {
+        "instrucao": "Leia a cena, faça as três perguntas (ritmo, estoque, trabalhador) e escolha o sistema.",
+        "exemplos": [
+          {
+            "contexto": "Um gerente com cronômetro anota quantos segundos cada operário leva para carregar uma barra de ferro e define o movimento 'certo'. Quem bate a meta ganha um prêmio. Ainda não há esteira na fábrica.",
+            "pergunta": "Qual sistema a cena mostra?",
+            "alternativas": [
+              "Taylorismo",
+              "Fordismo",
+              "Toyotismo"
+            ],
+            "correta": 0,
+            "explicacao": "Tempos e movimentos medidos, gerente planejando e prêmio por produtividade, sem esteira: taylorismo."
+          },
+          {
+            "contexto": "Uma fábrica produz só os modelos de carro que as concessionárias já venderam. As peças chegam do fornecedor poucas horas antes de serem usadas, e cada operário cuida de várias máquinas.",
+            "pergunta": "Qual sistema a cena mostra?",
+            "alternativas": [
+              "Fordismo",
+              "Toyotismo",
+              "Volvismo"
+            ],
+            "correta": 1,
+            "explicacao": "Produzir conforme a demanda, quase sem estoque (just in time), com trabalhador polivalente: toyotismo."
+          },
+          {
+            "contexto": "Um grupo de oito operários monta o carro quase inteiro numa mesma estação. Eles mesmos dividem as tarefas e revezam as funções ao longo do dia.",
+            "pergunta": "Qual sistema a cena mostra?",
+            "alternativas": [
+              "Toyotismo",
+              "Fordismo",
+              "Volvismo"
+            ],
+            "correta": 2,
+            "explicacao": "Grupo com autonomia montando o produto inteiro, sem esteira: volvismo. No toyotismo há equipes, mas a produção segue a demanda e o ritmo da linha."
+          }
+        ]
+      },
+      "questoes": [
+        {
+          "questao_id": "GEO.IND.ORG.Q1",
+          "enunciado": "Detroit, 1920: cada operário aperta o mesmo parafuso enquanto o chassi passa por ele; no pátio, milhares de carros pretos idênticos esperam comprador. A cena caracteriza o:",
+          "figura": null,
+          "alternativas": [
+            "fordismo",
+            "taylorismo",
+            "toyotismo",
+            "volvismo",
+            "trabalho artesanal"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "O que move o chassi, e quantos carros iguais estão parados no pátio?",
+          "explicacao": "Chassi passando pelo operário (esteira), carros idênticos (produção em massa padronizada) e pátio cheio (grande estoque): fordismo. O taylorismo mede tempos e movimentos, mas não criou a esteira; o toyotismo trabalha com estoque mínimo."
+        },
+        {
+          "questao_id": "GEO.IND.ORG.Q2",
+          "enunciado": "Qual é a ideia central do just in time?",
+          "figura": null,
+          "alternativas": [
+            "Produzir na quantidade e na hora em que há demanda, com estoque mínimo.",
+            "Produzir o máximo possível e guardar em grandes estoques para vender depois.",
+            "Cronometrar cada movimento para que o operário trabalhe mais depressa.",
+            "Deixar um grupo de operários montar o produto inteiro com autonomia.",
+            "Pagar salários altos para que os operários comprem o que produzem."
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Just in time quer dizer \"na hora certa\".",
+          "explicacao": "Just in time, do toyotismo, é produzir só o que foi pedido, na hora certa, sem estoque parado. As outras alternativas descrevem o fordismo (estoque grande, salários), o taylorismo (cronômetro) e o volvismo (grupo autônomo)."
+        },
+        {
+          "questao_id": "GEO.IND.ORG.Q3",
+          "enunciado": "Um engenheiro divide a fabricação de uma peça em pequenos gestos, mede com cronômetro o tempo de cada um e define o jeito 'certo' de fazer. Os operários só executam o que ele planejou. Essa é a base do:",
+          "figura": null,
+          "alternativas": [
+            "taylorismo",
+            "fordismo",
+            "toyotismo",
+            "volvismo",
+            "controle de qualidade total"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Repare em quem planeja e quem executa, e no instrumento usado.",
+          "explicacao": "Estudo de tempos e movimentos e separação entre quem planeja (gerente) e quem executa (operário): taylorismo, a administração científica. O fordismo usa essas ideias, mas acrescenta a esteira."
+        },
+        {
+          "questao_id": "GEO.IND.ORG.Q4",
+          "enunciado": "Em 1914, Henry Ford reduziu a jornada para 8 horas e passou a pagar a seus operários um salário bem acima da média. Qual era a lógica econômica dessa decisão no fordismo?",
+          "figura": null,
+          "alternativas": [
+            "Criar consumo em massa: trabalhadores com mais salário e tempo livre também comprariam os carros produzidos em massa.",
+            "Compensar o fim da esteira, que deixava o trabalho mais lento.",
+            "Pagar pela polivalência, já que cada operário operava várias máquinas.",
+            "Cumprir uma lei americana que já obrigava todas as fábricas a adotar 8 horas.",
+            "Premiar os grupos que decidiam como montar o carro inteiro."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Quem ia comprar tantos carros iguais?",
+          "explicacao": "Produção em massa precisa de consumo em massa: com salário maior e o 8 × 8 × 8, o operário virava também consumidor. Ford também queria reduzir a troca constante de funcionários, que deixavam a linha pela monotonia. Polivalência é do toyotismo; grupo autônomo, do volvismo.",
+          "passos": [
+            "O fordismo produz pouco ou muito?",
+            "Para vender tudo isso, quem precisa poder comprar?",
+            "Como o salário e a jornada ajudam nisso?"
+          ]
+        },
+        {
+          "questao_id": "GEO.IND.ORG.Q5",
+          "enunciado": "Uma fábrica de eletrônicos mantém pouquíssimo estoque. Quando um fornecedor atrasa, a produção para no mesmo dia. Esse risco é típico de qual sistema, e por quê?",
+          "figura": null,
+          "alternativas": [
+            "Toyotismo: no just in time, as peças chegam só quando vão ser usadas, sem estoque de reserva.",
+            "Fordismo: a esteira nunca para, por isso não precisa de estoque.",
+            "Taylorismo: o cronômetro impede que os operários esperem as peças.",
+            "Volvismo: os grupos autônomos decidem não guardar peças.",
+            "Toyotismo: o trabalhador polivalente fabrica na hora as peças que faltam."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Sem estoque, o que acontece quando a peça não chega?",
+          "explicacao": "O just in time do toyotismo economiza estoque, mas depende de fornecedores pontuais: se a peça atrasa, a linha para. O fordismo fazia o contrário, com estoques grandes. A última alternativa acerta o sistema, mas inventa o motivo."
+        },
+        {
+          "questao_id": "GEO.IND.ORG.Q6",
+          "enunciado": "Em que o volvismo se diferencia do fordismo?",
+          "figura": null,
+          "alternativas": [
+            "No volvismo, grupos de trabalhadores montam grandes partes do produto e organizam o próprio trabalho; no fordismo, cada um repete uma tarefa no ritmo da esteira.",
+            "No volvismo a esteira é mais rápida; no fordismo, mais lenta.",
+            "No volvismo o estoque é mínimo; no fordismo, a fábrica produz só sob encomenda.",
+            "No volvismo o gerente cronometra cada gesto; no fordismo, o operário decide o ritmo.",
+            "Não há diferença: volvismo é o nome sueco do fordismo."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Compare quem decide o ritmo e o tamanho da tarefa de cada trabalhador.",
+          "explicacao": "O volvismo trocou a esteira por grupos semiautônomos que montam o todo e decidem como trabalhar; no fordismo, a esteira dita o ritmo e cada um repete um gesto. As outras alternativas invertem ou misturam características."
+        },
+        {
+          "questao_id": "GEO.IND.ORG.Q7",
+          "enunciado": "Leia três anúncios de emprego:<br>I. \"Procuramos operador para apertar parafusos na linha de montagem; não é preciso experiência.\"<br>II. \"Buscamos operador que opere três tipos de máquina, trabalhe em equipe e faça o controle de qualidade da própria produção.\"<br>III. \"Vaga em equipe que monta o motor inteiro e decide como dividir as tarefas.\"<br>Os anúncios correspondem, na ordem, a:",
+          "figura": null,
+          "alternativas": [
+            "fordismo, toyotismo e volvismo",
+            "taylorismo, volvismo e toyotismo",
+            "toyotismo, fordismo e volvismo",
+            "fordismo, volvismo e toyotismo",
+            "volvismo, toyotismo e fordismo"
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Classifique um anúncio por vez, pelo que o trabalhador faz.",
+          "explicacao": "I: tarefa única e repetitiva na linha, sem qualificação: fordismo. II: várias máquinas, equipe e qualidade: toyotismo (polivalência). III: grupo que monta o todo e decide: volvismo.",
+          "passos": [
+            "Anúncio I: o trabalhador faz uma tarefa ou várias?",
+            "Anúncio II: que palavras indicam polivalência?",
+            "Anúncio III: quem decide como trabalhar?"
+          ]
+        },
+        {
+          "questao_id": "GEO.IND.ORG.Q8",
+          "enunciado": "Uma montadora adota o toyotismo e terceiriza a fabricação de bancos, vidros e painéis. Que consequência para os trabalhadores costuma acompanhar essa mudança?",
+          "figura": null,
+          "alternativas": [
+            "Parte dos empregos passa para fornecedores, muitas vezes com salários menores e menos direitos, e quem fica precisa ser polivalente.",
+            "Todos os operários passam a repetir um só gesto na esteira.",
+            "A fábrica contrata mais operários para manter grandes estoques.",
+            "Os operários ganham autonomia total para decidir o que produzir.",
+            "Desaparece a necessidade de qualificação, porque as tarefas ficam mais simples."
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Para onde vão os empregos das etapas terceirizadas, e o que se exige de quem fica?",
+          "explicacao": "Terceirizar transfere empregos para empresas fornecedoras, em geral com condições piores (precarização). Quem continua na montadora precisa operar várias máquinas e cuidar da qualidade. Gesto único e estoque grande são do fordismo."
+        },
+        {
+          "questao_id": "GEO.IND.ORG.A1",
+          "tipo": "aberta",
+          "enunciado": "Compare o <b>fordismo</b> e o <b>toyotismo</b> em três pontos: <b>estoque</b>, <b>tipo de produção</b> e <b>perfil do trabalhador</b>. Depois, explique <b>por que o toyotismo se espalhou</b> pelo mundo a partir da crise dos anos 1970.",
+          "figura": null,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Faça no rascunho uma tabela com duas colunas (fordismo, toyotismo) e três linhas antes de escrever.",
+          "passos": [
+            "Estoque: grande ou mínimo?",
+            "Produção: em massa e padronizada, ou flexível e sob demanda?",
+            "Trabalhador: tarefa única ou polivalente?",
+            "Crise: por que estoque grande virou problema quando as vendas caíram?"
+          ],
+          "checklist": [
+            "Comparei o estoque (grande no fordismo; mínimo, just in time, no toyotismo).",
+            "Comparei a produção (em massa e padronizada; flexível e conforme a demanda).",
+            "Comparei o trabalhador (especializado e repetitivo; polivalente, em equipe, com controle de qualidade).",
+            "Expliquei a difusão: com a crise dos anos 1970, as vendas caíram e manter estoques grandes ficou caro.",
+            "Usei conectivos de comparação (enquanto, já, ao contrário)."
+          ],
+          "modelo": "O <b>fordismo</b> produz <b>em massa</b> produtos <b>padronizados</b> e mantém <b>grandes estoques</b>; o trabalhador é especializado numa só tarefa, repetida no ritmo da esteira. <b>Já o toyotismo</b> adota o <b>just in time</b>: produz na hora e na quantidade da demanda, com <b>estoque mínimo</b> e produção <b>flexível</b>, em modelos variados; o trabalhador é <b>polivalente</b>, opera várias máquinas, trabalha em equipe e controla a qualidade. O toyotismo se espalhou a partir da <b>crise dos anos 1970</b> (choque do petróleo de 1973): com as vendas em queda, manter estoques enormes de produtos iguais ficou caro, e as empresas passaram a buscar um modelo que produzisse só o que era vendido e se adaptasse a um mercado mais variado.",
+          "comentario": "A comparação ponto a ponto é o que pontua: \"o fordismo era ruim e o toyotismo é moderno\" não compara nada. Na parte da crise, ligue causa e efeito: vendas caem → estoque vira custo → produção flexível ganha espaço."
+        }
+      ]
+    },
+    {
+      "missao_id": "mistura-geo",
+      "capitulo_id": "cap-mistura",
+      "icone": "🧩",
+      "titulo": "Qual critério decide?",
+      "subtitulo": "Cidades e indústria misturadas",
+      "intercalada": true,
+      "banco_de": {
+        "missoes": [
+          "moradia",
+          "ar",
+          "rede",
+          "lixo",
+          "revolucoes",
+          "capitalismo",
+          "producao"
+        ]
+      },
+      "sorteio": {
+        "por_tema": [
+          1,
+          2
+        ]
+      },
+      "regras": [
+        {
+          "tema_id": "GEO.URB.MORADIA",
+          "rotulo": "Moradia",
+          "texto": "Pergunte <b>que tipo de construção</b> é, <b>onde fica</b> e <b>quem sai ou quem chega</b>."
+        },
+        {
+          "tema_id": "GEO.URB.AMB",
+          "rotulo": "Ar e lixo",
+          "texto": "Ar: compare <b>de baixo para cima</b> ou <b>do centro para a borda</b>. Lixo: olhe <b>a superfície, o solo e a água</b> embaixo."
+        },
+        {
+          "tema_id": "GEO.URB.REDE",
+          "rotulo": "Tamanho e ligação",
+          "texto": "Pergunte qual é o critério: <b>forma, lei, deslocamento, quantidade ou função</b>."
+        },
+        {
+          "tema_id": "GEO.IND.REV",
+          "rotulo": "Revoluções",
+          "texto": "Ache a <b>energia e a tecnologia</b> da cena; depois, a <b>consequência</b> no espaço."
+        },
+        {
+          "tema_id": "GEO.IND.CAP",
+          "rotulo": "Fases do capitalismo",
+          "texto": "Pergunte <b>de onde vem o lucro</b> e <b>quem domina</b> a economia."
+        },
+        {
+          "tema_id": "GEO.IND.ORG",
+          "rotulo": "Formas de produção",
+          "texto": "Pergunte <b>quem dita o ritmo</b>, <b>como é o estoque</b> e <b>o que o trabalhador faz</b>."
         }
       ]
     }

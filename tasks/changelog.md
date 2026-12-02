@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-02 — Geografia Y10: capítulos Indústria e Misturar tudo
+
+- Prova `2026-12-geografia-y10` cobre agora o roteiro inteiro: capítulo Indústria (revoluções, fases do
+  capitalismo, formas de produção; 24 fechadas + 3 abertas) e capítulo Misturar tudo (intercalada de 12
+  questões sobre os 6 temas, cola de critérios). Total: 8 missões, 63 questões no arquivo.
+- `build.mjs`: `banco_de.missoes` não copia questões abertas (a mistura é só recuperação fechada).
+- Catálogo: `GEO.IND.*` com `EM13CHS401`, `bncc_conferida: false`.
+- Verificação: validador 0 erros; build; 41/42 testes (falha pré-existente); navegador (aula, portão da
+  ferramenta, mistura com 12 questões de 6 temas sem repetição consecutiva, 375 px sem rolagem, console limpo).
+
 ## 2026-12-02 — Perfil Y10 e prova de Geografia (capítulo Cidades)
 
 - Motor: `prova.perfil` ("y5" padrão | "y10"). No y10: classe `perfil-y10`, tipografia de sistema,

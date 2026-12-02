@@ -31,11 +31,16 @@ Entrega 1 — hoje (qua) à noite: motor + capítulo Urbana — FEITA 02/12, fal
       sorteio, 2ª tentativa, portão da ferramenta) e Y10 (passagem à 2ª missão, alternativa E correta/
       eliminada/embaralhada, aberta).
 
-Entrega 2 — qui de manhã: capítulo Indústrias + mistura curta
-- [ ] Revoluções (características **e consequências**), 4 fases do capitalismo incl. global (com fonte
-      citada), taylorismo/fordismo/toyotismo/volvismo, cartel/truste/holding, 3ª RI e Brasil (capacitação técnico-científica).
-- [ ] Intercalada ≤8–12 questões para o fim de quinta, com cola de critérios; sexta só reencontra.
-- [ ] Sessão de qui: ~4 objetivas + 2 abertas curtas.
+Entrega 2 — antecipada para qua 02/12 a pedido de Marco (roteiro inteiro num artefato só)
+- [x] Capítulo Indústria: revoluções (características e consequências), capitalismo comercial/
+      industrial/financeiro/global, taylorismo/fordismo/toyotismo/volvismo. 3 missões, 24 fechadas + 3 abertas.
+      Fontes: caderno da aluna (taylorismo e fordismo) e BNCC EM13CHS401 (a conferir com a professora).
+      Cartel/truste/holding, industrialização clássica/planificada/tardia e Brasil ficaram fora: não estão no roteiro.
+- [x] Capítulo Misturar tudo: intercalada com 12 questões (2 por tema, 6 temas), cola de critérios, sem abertas
+      (build passou a não emprestar abertas via banco_de).
+- [x] Revisão factual por subagente aplicada (Factory Act 1833, petróleo fora da partilha da África, datas da
+      fase global, 4 enunciados que a regra resolvia sozinha, 5 distratores fracos).
+- [ ] Opcional: aberta curta "2 características do taylorismo e 2 do fordismo", se Marco quiser reforçar o caderno.
 
 Sexta de manhã: recordação livre em papel (2–3 itens, um desenhado: perfil vertical da inversão
 térmica), conferida com as colas. Sem app novo.

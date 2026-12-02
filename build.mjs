@@ -250,6 +250,7 @@ for (let i = 0; i < (prova.missoes || []).length; i++) {
         continue;
       }
       for (const q of mo.questoes) {
+        if (ehAberta(q)) continue; // a aberta é da missão de ensino; a mistura é só recuperação fechada
         const copia = { ...q, tema_id: mo.tema_id, eixo: mo.eixo, subtema: mo.subtema,
                         habilidade_bncc: mo.habilidade_bncc ?? null };
         emprestadas.push(copia);
