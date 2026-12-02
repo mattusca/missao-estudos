@@ -224,6 +224,25 @@ body.focus .pop{animation:none;}
 /* pausa sugerida */
 .pausebox{background:var(--violet-soft);border-radius:14px;padding:16px;margin:18px 0 4px;text-align:center;}
 .pausebox strong{font-family:'Fredoka',sans-serif;display:block;font-size:1.05rem;margin-bottom:6px;}
+/* questão aberta (perfil y10) */
+.aberta textarea{width:100%;min-height:150px;border:2px solid var(--line,#d9e2ec);border-radius:12px;padding:12px;
+  font:inherit;font-size:1rem;line-height:1.5;resize:vertical;box-sizing:border-box;background:#fff;color:var(--ink);}
+.aberta .checklist label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #eef2f6;cursor:pointer;}
+.aberta .checklist input{margin-top:4px;transform:scale(1.2);}
+.aberta .modelo{background:#f4f7fb;border-radius:12px;padding:14px;margin:12px 0;line-height:1.55;}
+.aberta .faixas{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;}
+.aberta .faixas button{flex:1 1 90px;border:2px solid #d9e2ec;background:#fff;border-radius:10px;padding:8px;font:inherit;text-align:left;}
+.aberta .faixas button.on{border-color:var(--violet);background:var(--violet-soft);}
+.aberta .faixas small{display:block;color:var(--ink-soft);font-size:.78rem;}
+.aberta .etapa{margin-top:14px;}
+/* perfil y10: sóbrio. Só vale com a classe no body; o y5 não muda. */
+body.perfil-y10 *:not(svg):not(svg *){font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif !important;}
+body.perfil-y10 #shieldIcon, body.perfil-y10 #streak, body.perfil-y10 .xpop, body.perfil-y10 #medalIcon{display:none !important;}
+body.perfil-y10 .hud .medals{display:none;}
+body.perfil-y10 .pop{animation:none !important;}
+body.perfil-y10 .lesson-box > strong:first-child{display:block;margin-bottom:4px;}
+body.perfil-y10 .question{font-weight:500;}
+body.perfil-y10 .question b{font-weight:700;}
 figure.chart{margin:0 0 14px;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 10px 6px;}
 figure.chart figcaption{font-size:.83rem;color:var(--ink-soft);text-align:center;margin-top:4px;font-weight:600;}
 .pop{animation:pop .4s cubic-bezier(.3,1.6,.5,1);}
@@ -823,9 +842,40 @@ const N_MISSOES  = missoes.length;
    distribuição de dificuldade do sorteio, e o banco é maior que a aplicação. */
 /* Na missão intercalada o plano vale por TEMA: são tantas questões quantos
    temas houver no banco, vezes o tamanho da lista de dificuldades. */
-const tamanhoMissao = m => m.sorteio?.por_tema?.length
-  ? new Set(m.questoes.map(q => q.tema_id).filter(t => t != null)).size * m.sorteio.por_tema.length
-  : (m.sorteio?.dificuldades?.length || m.questoes.length);
+/* Questão `aberta` (só perfil y10) fica fora do sorteio: toda aberta do banco é
+   aplicada, no fim da missão. Ver sortearQuestoes. */
+const ehAberta = q => q?.tipo === 'aberta';
+const fechadasDe = m => m.questoes.filter(q => !ehAberta(q));
+const tamanhoMissao = m => (m.sorteio?.por_tema?.length
+  ? new Set(fechadasDe(m).map(q => q.tema_id).filter(t => t != null)).size * m.sorteio.por_tema.length
+  : (m.sorteio?.dificuldades?.length || fechadasDe(m).length))
+  + (m.sorteio ? m.questoes.filter(ehAberta).length : 0);
+
+/* Perfil da prova: "y5" (padrão, ausente = y5) ou "y10". Tudo o que muda no
+   y10 é apresentação, ligada a esta classe e a guardas com Y10. O estado
+   (medalhas em S.done, XP, sequência) é gravado igual, porque S.done destrava
+   a missão seguinte. As acomodações do y5 (CLAUDE.md §1) não passam por aqui. */
+const Y10 = PROVA.perfil === 'y10';
+const LETRAS = 'ABCDE';
+if (Y10) {
+  document.body.classList.add('perfil-y10');
+  /* Sem emojis no y10: tira dos textos que o motor escreve, sem tocar o que
+     ela digita (valor de textarea não é nó de texto). */
+  const EMOJI = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B50}\u{2B06}\u{2194}-\u{21AA}\u{FE0F}\u{200D}]/gu;
+  const limpar = raiz => {
+    const w = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) {
+      if (n.parentElement?.closest('textarea,svg')) continue;
+      if (EMOJI.test(n.nodeValue)) { EMOJI.lastIndex = 0; n.nodeValue = n.nodeValue.replace(EMOJI, '').replace(/ {2,}/g, ' '); }
+      EMOJI.lastIndex = 0;
+    }
+  };
+  new MutationObserver(ms => ms.forEach(m => {
+    if (m.type === 'characterData') limpar(m.target.parentNode || document.body);
+    else m.addedNodes.forEach(n => limpar(n.nodeType === 3 ? n.parentNode : n));
+  })).observe(document.body, { childList: true, subtree: true, characterData: true });
+  limpar(document.body);
+}
 const N_QUESTOES = missoes.reduce((a, m) => a + tamanhoMissao(m), 0);
 
 /* ============================ FIGURAS ============================
@@ -1626,6 +1676,15 @@ function intercalar(grupos){
 }
 
 function sortearQuestoes(m){
+  /* Abertas ficam fora do sorteio e entram todas no fim: o sorteio por
+     dificuldade é das fechadas, e a aberta é a tarefa de escrita da sessão. */
+  const aberta=q=>q?.tipo==='aberta';
+  const abertas=m.questoes.filter(aberta);
+  if(!abertas.length) return sortearFechadas(m);
+  if(!m.sorteio) return m.questoes.slice();
+  return [...sortearFechadas({...m,questoes:m.questoes.filter(q=>!aberta(q))}),...abertas];
+}
+function sortearFechadas(m){
   /* Missão intercalada: o plano de dificuldade vale POR TEMA, não pela missão
      inteira. Seis temas × [1,2] = doze questões, duas de cada tema. */
   const porTema=m.sorteio?.por_tema;
@@ -1669,6 +1728,7 @@ let errosDaMissao=[];
 function renderQ(){
   const m=missoes[S.mod],q=qsAtivas[S.q];
   S.usedHint=false;chosen=null;stepsShown=0;attempts=0;
+  el('opts').classList.remove('aberta');
   el('qTag').textContent=m.titulo;
   /* O texto de leitura fica visível DURANTE as questões — é exatamente o que o
      cartão fixo serve para fazer. Ele mora só em `dados.texto`, e não também na
@@ -1687,8 +1747,8 @@ function renderQ(){
   el('qText').innerHTML=`<span class="muted" style="font-size:.9rem;font-weight:600">Desafio ${S.q+1} de ${qsAtivas.length}</span><br>${q.enunciado}`;
   el('qFigure').innerHTML=figuraHTML(q.figura,m);
   const box=el('opts');box.innerHTML='';
-  q.alternativas.forEach((t,i)=>{const b=document.createElement('button');b.className='opt';
-    b.innerHTML=`<span class="letter">${'ABCD'[i]}</span><span>${t}</span>`;b.onclick=()=>select(i);box.appendChild(b);});
+  (q.alternativas||[]).forEach((t,i)=>{const b=document.createElement('button');b.className='opt';
+    b.innerHTML=`<span class="letter">${LETRAS[i]}</span><span>${t}</span>`;b.onclick=()=>select(i);box.appendChild(b);});
   el('feedback').className='feedback';el('feedback').innerHTML='';
   el('hintBox').className='hintbox';el('hintBox').innerHTML='';
   el('hintBtn').classList.remove('hidden');
@@ -1700,8 +1760,61 @@ function renderQ(){
   el('stepBtn').classList.toggle('hidden',!q.passos?.length);
   el('stepBtn').disabled=false;
   el('stepBtn').textContent='🧩 Quebrar em partes';
+  el('hintBtn').classList.toggle('hidden',!q.dica);
   iniciarRelogio();
+  if(ehAberta(q))renderAberta(q);
   show('quiz');
+}
+
+/* ====== QUESTÃO ABERTA (perfil y10) ======
+   Escreve → confere os requisitos do comando ANTES de ver o modelo → vê a
+   resposta-modelo comentada → escolhe a faixa da rubrica da escola → reescreve
+   o trecho mais fraco (opcional). O checklist não vira nota: soma de caixas não
+   é a rubrica, que é holística. Nada disso vai à planilha: o dash divide
+   "acerto sem apoio" por todos os eventos do tema, e uma autoavaliação ali
+   derrubaria o indicador. A linha da aberta só entra com a coluna de formato. */
+const FAIXAS=[[0,'Fora do tema ou incorreta'],[25,'No tema, mas sem entender o conceito'],
+  [50,'Alguns conceitos, cumpre em parte'],[75,'Quase toda correta e argumentada'],[100,'Completa: conceito, evidência e explicação']];
+function renderAberta(q){
+  const box=el('opts');box.classList.add('aberta');
+  box.innerHTML=`<textarea id="abTexto" placeholder="Escreva sua resposta aqui. Identifique o conceito, aponte a pista do texto ou da imagem e explique."></textarea>`;
+  const t=el('abTexto');
+  t.addEventListener('input',()=>{marcarPrimeiroToque();
+    const c=el('confirmBtn');const pronto=t.value.trim().length>=20;
+    c.classList.toggle('hidden',!pronto);c.textContent='Terminei: conferir';});
+}
+function conferirAberta(){
+  const q=qsAtivas[S.q],box=el('opts'),t=el('abTexto');
+  el('confirmBtn').classList.add('hidden');el('hintBtn').classList.add('hidden');el('stepBtn').classList.add('hidden');
+  t.readOnly=true;relogio=null;
+  const etapa=document.createElement('div');etapa.className='etapa';
+  etapa.innerHTML=`<strong>Antes de ver o modelo: o que a sua resposta já tem?</strong>
+    <div class="checklist">${(q.checklist||[]).map((c,i)=>`<label><input type="checkbox" data-i="${i}"><span>${c}</span></label>`).join('')}</div>
+    <div class="center" style="margin-top:10px"><button class="btn mint" id="abVerModelo">Ver a resposta-modelo</button></div>`;
+  box.appendChild(etapa);
+  el('abVerModelo').onclick=()=>{
+    el('abVerModelo').remove();
+    box.querySelectorAll('.checklist input').forEach(i=>i.disabled=true);
+    const m=document.createElement('div');m.className='etapa';
+    m.innerHTML=`<strong>Resposta-modelo</strong><div class="modelo">${q.modelo}</div>
+      ${q.comentario?`<div class="muted">${q.comentario}</div>`:''}
+      <div class="etapa"><strong>Comparando com o modelo, em que faixa a escola colocaria a sua?</strong>
+      <div class="faixas">${FAIXAS.map(([v,d])=>`<button data-v="${v}">${v}%<small>${d}</small></button>`).join('')}</div></div>`;
+    box.appendChild(m);
+    m.querySelectorAll('.faixas button').forEach(b=>b.onclick=()=>{
+      m.querySelectorAll('.faixas button').forEach(x=>x.classList.toggle('on',x===b));
+      if(!el('abReescrita')){
+        const r=document.createElement('div');r.className='etapa';
+        r.innerHTML=`<strong>Reescreva só o trecho mais fraco (opcional)</strong>
+          <textarea id="abReescrita" style="min-height:90px" placeholder="Ex.: a frase que faltou com a pista do estímulo."></textarea>`;
+        box.appendChild(r);
+      }
+      const fb=el('feedback');fb.className='feedback ok show';
+      fb.innerHTML=`<strong>Registrado para você.</strong>Escrever e se comparar com o modelo é o treino mais próximo da prova. Esta avaliação fica só neste aparelho.`;
+      if(!b.closest('.faixas').dataset.pago){b.closest('.faixas').dataset.pago='1';S.xp+=50;hud();save();}
+      el('nextBtn').classList.remove('hidden');
+    });
+  };
 }
 
 /* 1º toque escolhe, 2º confirma — evita o clique impulsivo */
@@ -1709,9 +1822,11 @@ function select(i){
   marcarPrimeiroToque();
   chosen=i;
   [...el('opts').children].forEach((b,j)=>b.classList.toggle('chosen',j===i));
-  const c=el('confirmBtn');c.classList.remove('hidden');c.textContent=`Confirmar ${'ABCD'[i]}`;
+  const c=el('confirmBtn');c.classList.remove('hidden');c.textContent=`Confirmar ${LETRAS[i]}`;
 }
-el('confirmBtn').onclick=()=>{if(chosen!==null)answer(chosen);};
+el('confirmBtn').onclick=()=>{
+  if(ehAberta(qsAtivas[S.q])){conferirAberta();return;}
+  if(chosen!==null)answer(chosen);};
 
 /* andaime: revela uma etapa por vez */
 el('stepBtn').onclick=()=>{
@@ -1729,7 +1844,8 @@ el('hintBtn').onclick=()=>{
   el('hintBox').className='hintbox show';el('hintBox').innerHTML=`<b>Dica:</b> ${q.dica}`;
   el('hintBtn').classList.add('hidden');};
 
-const PRAISE=['Boa! 🎯','Isso aí! ✨','Mandou bem! 🚀','Exatamente! 💚','Perfeito! ⭐','Você pegou o jeito! 🔥'];
+const PRAISE=Y10?['Correto.','Isso: leitura certa do estímulo.','Certo.','Exato.']
+  :['Boa! 🎯','Isso aí! ✨','Mandou bem! 🚀','Exatamente! 💚','Perfeito! ⭐','Você pegou o jeito! 🔥'];
 
 function answer(choice){
   const m=missoes[S.mod],q=qsAtivas[S.q],ok=choice===q.correta;
@@ -1745,7 +1861,7 @@ function answer(choice){
     });
     fb.className='feedback no show';
     fb.innerHTML=`<strong>Não foi essa — mas você ainda tem uma tentativa 💪</strong>
-      Eliminei a alternativa ${'ABCD'[choice]}. Releia o enunciado devagar${q.passos?.length?' ou use o 🧩 para quebrar em partes':''} e escolha de novo.`;
+      Eliminei a alternativa ${LETRAS[choice]}. Releia o enunciado devagar${q.passos?.length?' ou use o 🧩 para quebrar em partes':''} e escolha de novo.`;
     return;
   }
 
@@ -1770,10 +1886,10 @@ function answer(choice){
     const erro={mod:m.titulo,questao_id:q.questao_id,q:q.enunciado.replace(/<\/?mark>|<\/?b>|<\/?i>/g,''),ans:q.alternativas[q.correta],why:q.explicacao};
     S.errors.push(erro);errosDaMissao.push(erro);
     let shieldMsg='';
-    if(S.shield){S.shield=false;shieldMsg='<br><b>🛡️ Escudo usado:</b> sua sequência de acertos continua de pé.';}
+    if(S.shield&&!Y10){S.shield=false;shieldMsg='<br><b>🛡️ Escudo usado:</b> sua sequência de acertos continua de pé.';}
     else S.streak=0;
     fb.className='feedback no show';
-    fb.innerHTML=`<strong>Ainda não — e agora você não erra mais essa</strong>Resposta certa: <b>${'ABCD'[q.correta]}) ${q.alternativas[q.correta]}</b><br>${q.explicacao}${shieldMsg}
+    fb.innerHTML=`<strong>Ainda não — e agora você não erra mais essa</strong>Resposta certa: <b>${LETRAS[q.correta]}) ${q.alternativas[q.correta]}</b><br>${q.explicacao}${shieldMsg}
       <span class="xpop">+${gained} XP por encarar o desafio até o fim</span>`;
   }
   /* A linha sai aqui, no desfecho da questão — nunca no meio da 2ª chance,
@@ -1789,7 +1905,8 @@ el('nextBtn').onclick=()=>{
   else finishModule();};
 
 function finishModule(){
-  const m=missoes[S.mod],c=S.correctInMod||0,n=qsAtivas.length;
+  /* A aberta não tem certo/errado: a medalha conta só as fechadas. */
+  const m=missoes[S.mod],c=S.correctInMod||0,n=qsAtivas.filter(q=>!ehAberta(q)).length;
   const medal=c===n?'🥇':c>=n-1?'🥈':'🥉';
   /* Refazer uma missão não é conquistar o capítulo de novo: quem já estava
      concluída não dispara o cartão de fim de capítulo nem a celebração. */
@@ -1826,6 +1943,7 @@ function finishModule(){
    capítulo, e dois convites de descanso empilhados viram ruído. */
 function offerPause(modIdx){
   const area=el('pauseArea');area.innerHTML='';
+  if(PROVA.perfil==='y10')return;
   const temCapitulo=capitulosDe().length>0&&!!missoes[modIdx]?.capitulo_id;
   if(temCapitulo&&ultimaDoCapitulo(modIdx))return;
   const pos=temCapitulo?indiceNoCapitulo(modIdx):modIdx;
@@ -1962,6 +2080,7 @@ function reset(){const f=S.focus,imp=S.importados||{};
   store.clear().then(save);hud();applyFocus();drawMap();}
 
 function confetti(n){
+  if(PROVA.perfil==='y10')return;
   if(S.focus)return;
   const cs=['#2fae94','#f2604c','#ffc857','#7a6cf0'];
   for(let i=0;i<n;i++){const d=document.createElement('div');d.className='confetti';

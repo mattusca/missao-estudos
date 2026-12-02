@@ -66,6 +66,11 @@ else if (new Set(prova.alunas).size !== prova.alunas.length)
   erros.push('`alunas` tem nome repetido — viraria duas pessoas diferentes no log');
 else if (!prova.alunas.some(a => /\(teste\)/i.test(a)))
   erros.push('`alunas` precisa incluir ao menos uma pessoa com "(teste)" para não misturar testes adultos ao progresso da aluna');
+// perfil: "y5" (padrão, ausente) | "y10". Muda apresentação e formatos aceitos.
+if (prova.perfil != null && !['y5','y10'].includes(prova.perfil))
+  erros.push(`perfil inválido: ${prova.perfil} (use "y5" ou "y10")`);
+const Y10 = prova.perfil === 'y10';
+const ehAberta = q => q?.tipo === 'aberta';
 const CONTEXTOS = ['prova','revisao_espacada','treino_livre'];
 if (prova.contexto && !CONTEXTOS.includes(prova.contexto))
   erros.push(`contexto inválido: ${prova.contexto}`);
@@ -360,7 +365,7 @@ for (const m of prova.missoes) {
           erros.push(`sorteio "por_tema" num banco em que nenhuma questão tem tema_id: ${m.missao_id}`);
         for (const t of temas) for (const d of new Set(plano)) {
           const pedidas = plano.filter(x => x === d).length;
-          const temNoBanco = m.questoes.filter(q => q.tema_id === t && q.dificuldade === d).length;
+          const temNoBanco = m.questoes.filter(q => !ehAberta(q) && q.tema_id === t && q.dificuldade === d).length;
           if (temNoBanco < pedidas)
             erros.push(`banco insuficiente em ${m.missao_id}: o tema ${t} precisa de ${pedidas} questão(ões) de dificuldade ${d} e tem ${temNoBanco}`);
         }
@@ -373,7 +378,7 @@ for (const m of prova.missoes) {
         erros.push(`sorteio com dificuldade fora de 1-3: ${m.missao_id}`);
       else for (const d of new Set(plano)) {
         const pedidas = plano.filter(x => x === d).length;
-        const temNoBanco = m.questoes.filter(q => q.dificuldade === d).length;
+        const temNoBanco = m.questoes.filter(q => !ehAberta(q) && q.dificuldade === d).length;
         if (temNoBanco < pedidas)
           erros.push(`banco insuficiente em ${m.missao_id}: o sorteio pede ${pedidas} de dificuldade ${d} e o banco tem ${temNoBanco}`);
       }
@@ -386,8 +391,22 @@ for (const m of prova.missoes) {
     idsDaMissao.add(q.questao_id);
     if (ids.has(q.questao_id) && !copiaLegitima) erros.push(`questao_id duplicado: ${q.questao_id}`);
     if (!copiaLegitima) ids.add(q.questao_id);
-    if (q.correta == null || !q.alternativas[q.correta]) erros.push(`gabarito inválido: ${q.questao_id}`);
+    if (q.tipo != null && q.tipo !== 'aberta') erros.push(`tipo de questão desconhecido "${q.tipo}": ${q.questao_id}`);
+    if (ehAberta(q)) {
+      /* Aberta: estímulo + comando, checklist dos requisitos do comando e
+         resposta-modelo. Só no perfil y10, e nunca vira linha na planilha. */
+      if (!Y10) erros.push(`questão aberta só existe no perfil y10: ${q.questao_id}`);
+      if (!String(q.enunciado || '').trim()) erros.push(`aberta sem enunciado: ${q.questao_id}`);
+      if (!Array.isArray(q.checklist) || q.checklist.length < 2 || q.checklist.some(c => !String(c || '').trim()))
+        erros.push(`aberta precisa de checklist com 2+ itens: ${q.questao_id}`);
+      if (!String(q.modelo || '').trim()) erros.push(`aberta sem resposta-modelo: ${q.questao_id}`);
+      if (q.alternativas != null) erros.push(`aberta não tem alternativas: ${q.questao_id}`);
+    } else {
+    if (!Array.isArray(q.alternativas) || (Y10 ? q.alternativas.length !== 5 : q.alternativas.length > 4))
+      erros.push(`${q.questao_id}: ${Y10 ? 'perfil y10 exige 5 alternativas (A–E)' : 'máximo de 4 alternativas no perfil y5'}`);
+    if (q.correta == null || !q.alternativas?.[q.correta]) erros.push(`gabarito inválido: ${q.questao_id}`);
     if (!q.dica || !q.explicacao) erros.push(`sem dica ou explicação: ${q.questao_id}`);
+    }
     if (![1,2,3].includes(q.dificuldade)) erros.push(`dificuldade fora de 1-3: ${q.questao_id}`);
     if (q.passos != null && (!Array.isArray(q.passos) || !q.passos.length))
       erros.push(`passos vazios ou malformados: ${q.questao_id}`);
@@ -413,10 +432,11 @@ for (const m of prova.missoes) {
 // TypeError no lugar da lista de erros esconde justamente o erro que a explica.
 const fixas = prova.missoes.flatMap(m => (m.questoes || []).filter(q => q.alternativas_fixas));
 if (fixas.length >= 5) {
-  const dist = [0,0,0,0];
+  // tamanho pelo perfil: com 5 alternativas, dist[4]++ num array de 4 dava NaN e a checagem sumia
+  const dist = new Array(Y10 ? 5 : 4).fill(0);
   fixas.forEach(q => dist[q.correta]++);
   if (Math.max(...dist) > fixas.length * 0.4)
-    erros.push(`gabarito desbalanceado nas questões de ordem fixa: ${dist.join('/')} (A/B/C/D)`);
+    erros.push(`gabarito desbalanceado nas questões de ordem fixa: ${dist.join('/')} (${'ABCDE'.slice(0, dist.length).split('').join('/')})`);
 }
 
 if (erros.length) { console.error('Build abortado:\n- ' + erros.join('\n- ')); process.exit(1); }

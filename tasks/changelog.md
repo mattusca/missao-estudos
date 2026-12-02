@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-02 — Perfil Y10 e prova de Geografia (capítulo Cidades)
+
+- Motor: `prova.perfil` ("y5" padrão | "y10"). No y10: classe `perfil-y10`, tipografia de sistema,
+  sem emojis (observador só no y10), confete, escudo, pausa sugerida, medalhas no HUD e XP visível;
+  estado gravado igual (S.done destrava a missão seguinte). Letras A–E por índice.
+- Tipo `aberta` (só y10): texto → checklist antes do modelo → resposta-modelo comentada → faixa da
+  rubrica da escola → reescrita opcional. Fica fora do sorteio (aplicada no fim), fora da medalha
+  e **não gera linha na planilha** (protege o "acerto sem apoio" do dashboard).
+- Build: valida `perfil`, aberta (checklist, modelo, sem alternativas) e 5 alternativas no y10;
+  balanceamento de gabarito com tamanho por perfil (antes, a 5ª alternativa dava NaN e pulava a
+  checagem). `validar-conteudo.py` aceita 5 alternativas e pula abertas.
+- Catálogo: `GEO.URB.*` e `GEO.IND.*`, BNCC nula.
+- Prova `2026-12-geografia-y10` (Manuela + testes): capítulo Cidades com 4 missões e 36 questões.
+  Missão de referência revisada por outro agente antes da expansão; cross-review do plano
+  (Codex + Grok) em `tasks/cross-review-log.md`.
+- Testes: 41/42; a falha restante ("sorteios reais… 46 questões") já existia antes desta mudança.
 ## 2026-10-14 — Prova de leitura: A queda dos moais
 
 - Nova prova `2026-10-MOAIS-Y5` (`data/provas/2026-10-moais-y5.json`), curta, no formato da
@@ -52,6 +68,111 @@
 - Verificação: build OK, 42/42 testes, sorteio simulado 100× por missão, navegação no
   navegador (escolha de pessoa, aula fatiada, portão da ferramenta, dois toques, linha de
   telemetria com 29 campos na fila local).
+
+## 2026-09-15 — Análise de avaliações escolares na conversa
+
+- Examinadas nove fotos fornecidas pelo responsável; separados acertos/erros visíveis,
+  notas globais e hipóteses que a amostra não permite confirmar.
+- Conferidos os exemplos de ordenação decimal, troco, múltiplos e frações.
+- Limitação: várias fotos mostram apenas a abertura da avaliação; sem base para
+  atribuir causa aos erros nem inferir evolução temporal ou perfil cognitivo.
+- Entrega na conversa; sem armazenar notas individuais ou imagens no repositório,
+  sem mudança no aplicativo, commit ou publicação. Registros anteriores preservados.
+
+## 2026-09-11 — Versão 2 da pesquisa de harness, revisão 80/20
+
+- Atualizado o mesmo `research/ai-harness-transcript-review.md` com cinco
+  afirmações centrais, evidência favorável, contraponto/lacuna e decisão condicional.
+  A tabela original dos nove vídeos foi preservada como referência ao final.
+- Aplicado processo enxuto: critérios de conclusão, releitura dirigida de fontes
+  já reunidas, uma revisão crítica independente e uma rodada de correções.
+  O revisor recebeu afirmações e fontes, sem a justificativa do autor ou a v1.
+- Incorporados contrapontos à simplificação indiscriminada, limites do revisor,
+  ausência de demonstração geral de benefício líquido do Gauntlet e caráter
+  hipotético do ganho de memória. Cada decisão inclui condições para revê-la.
+- Explicitadas diferenças entre contexto separado e comparação cega, sucesso
+  e parada; recomendação de preservar a melhor versão e verificar o conjunto.
+- Verificação: cinco afirmações completas, tabela de fontes preservada, 31
+  timestamps coerentes com os horários dos rótulos, nenhum marcador de trabalho
+  incompleto e `git diff --check` aprovado. Sem nova coleta ampla ou benchmark;
+  não se atribui ganho medido de desempenho à revisão editorial.
+- Somente artefato e registros; sem alteração de instruções ou aplicativo,
+  commit ou publicação. Trabalho anterior preservado.
+
+## 2026-09-11 — Pesquisa em transcrições e entrevistas sobre harness
+
+- Criado `research/ai-harness-transcript-review.md`, com nove vídeos, datas,
+  contexto dos modelos, passagens localizáveis e recomendações de arquitetura/workflow.
+  Exportadas legendas automáticas originais de quatro vídeos Maestros e cinco
+  entrevistas/palestras: Boris Cherny (Lenny, Pragmatic Engineer e YC), Michael
+  Bolin (Turing Post) e Dominik Kundel (AI Engineer). Leitura temática, sem audição integral.
+- Confirmado o relato de redução de 80% do system prompt na fonte original:
+  https://www.youtube.com/watch?v=qyPCVqFUyDo&t=269s (publicação 27/07/2026).
+  Preservadas as ressalvas sobre comportamento do produto e controles de execução.
+- Diferenciados skills/contexto, revisão iterativa, continuação e agendamento;
+  Gauntlet tratado como opção condicionada à tarefa. Incluídos limites e ressalvas
+  das demonstrações do canal e plano de comparação empírica ainda não executado.
+- Verificação: auditoria independente sem erro bloqueante, conferência de datas
+  e transcrições pela equipe, links temporais checados e `git diff --check`.
+  Corrigida formulação que confundia custo do avaliador com perda de qualidade.
+- Somente documento e registros de tarefa; alterações anteriores preservadas.
+  Sem mudança nas instruções, no aplicativo, commit, publicação ou benchmark local.
+
+## 2026-09-11 — Revisão temporal das práticas de harness
+
+- Consolidadas datas exibidas diretamente nas descrições do YouTube: skills
+  (`r11NfCSepTE`, 23/04/2026), auto-otimização (`p8iB3CU5J1E`, 18/07/2026),
+  conselhos (`ZQIbgHsf_iE`, 09/08/2026) e Gauntlet (`BgXwUTyV0P4`, 11/08/2026).
+- Confrontados os relatos do canal com fontes primárias: Anthropic, harness de
+  24/03/2026 (https://www.anthropic.com/engineering/harness-design-long-running-apps),
+  e OpenAI, revisão de skills e prompts de 11/09/2026
+  (https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra).
+- Diferenciadas simplificações relatadas por modelo de princípios persistentes;
+  Gauntlet tratado como padrão complementar de avaliação, sem superioridade universal.
+  Consulta à documentação atual de Agents API e subagentes; pesquisa independente.
+- Entrega na conversa. Sem alteração de instruções, skills, aplicativo ou publicação;
+  eficácia das adaptações no projeto ainda depende de comparação controlada local.
+
+## 2026-09-10 — Pesquisa sobre arquitetura e workflow de IA
+
+- Complemento solicitado: Gauntlet Loop não havia sido investigado na primeira
+  síntese. Conferidos descrição e capítulos de https://www.youtube.com/watch?v=BgXwUTyV0P4
+  e o guia primário https://somethingbig.ai/gauntlet-loop. Diferenciados referência
+  concreta, crítico com contexto novo, inspeção do artefato e comparação cega.
+
+- Canal Maestros da IA consultado diretamente no navegador; descrições e capítulos
+  dos vídeos `r11NfCSepTE` (skills), `ZQIbgHsf_iE` (instruções e verificação) e
+  `p8iB3CU5J1E` (memória e auto-otimização) conferidos. URLs no formato
+  `https://www.youtube.com/watch?v=<id>`. Transcrições não disponíveis nesta consulta.
+- Lido o material oficial https://resumeloopengineering.maestrosdaia.com/ e
+  cruzados princípios com https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills
+  e https://www.anthropic.com/engineering/building-effective-agents.
+- Síntese entregue na conversa com práticas de contexto modular, critérios de
+  conclusão, verificação, memória e complexidade proporcional. Revisão independente
+  dos limites das atribuições; promessas numéricas de desempenho não validadas.
+- Apenas registros de tarefa alterados, preservando alterações anteriores.
+  Nenhuma implementação, teste do aplicativo, commit ou publicação neste escopo.
+
+## 2026-09-10 — Organização das tarefas na interface do Codex
+
+- Conferidos os históricos das seis tarefas com título genérico de revisão de
+  segurança: sessões externas importadas, com escopos diferentes e execução concluída.
+- Arquivadas as seis revisões, preservando seus históricos; as duas conversas de
+  estrutura inicial receberam títulos que distinguem início e continuação.
+- Lista consultada novamente: quatro tarefas do projeto visíveis, sem as revisões
+  arquivadas. Organização da interface; sem alteração no aplicativo ou nas auditorias.
+
+## 2026-09-09 — Terceira sessão no comparativo privado de Hugo
+
+- Atualizado o mesmo HTML temporário externo ao repositório com a nova sessão,
+  mantendo as anteriores, a fonte verificável e a opção de impressão.
+- Consulta autenticada por intervalos do Sheets, conferência de duplicatas e
+  revisão independente dos cálculos. Capítulos da mesma sessão separados sem
+  contar como ocasiões distintas; ausência de tema diferenciada de erro.
+- Comparação descritiva, com cobertura e versões explicitadas. Dados individuais
+  permanecem apenas no artefato privado; nenhuma publicação ou mudança no aplicativo.
+- Conferido no Chrome em 320, 390, 800 e 1280 px, incluindo números sem sobreposição,
+  expansão da fonte, impressão e ausência de requisições externas ou erros de JavaScript.
 
 ## 2026-09-08 — Envio persistente com confirmação de gravação
 

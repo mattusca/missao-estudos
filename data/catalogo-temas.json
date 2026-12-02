@@ -268,5 +268,65 @@
     "habilidade_bncc": "EF05MA19",
     "nivel_conteudo": "Y5",
     "bncc_conferida": false
+  },
+  {
+    "tema_id": "GEO.URB.MORADIA",
+    "materia": "Geografia",
+    "eixo": "Geografia Urbana",
+    "tema": "Problemas urbanos sociais",
+    "subtema": "Moradia: favela, favelização, cortiço e gentrificação",
+    "habilidade_bncc": null,
+    "nivel_conteudo": "Y10",
+    "bncc_conferida": false
+  },
+  {
+    "tema_id": "GEO.URB.AMB",
+    "materia": "Geografia",
+    "eixo": "Geografia Urbana",
+    "tema": "Problemas urbanos ambientais",
+    "subtema": "Inversão térmica, ilha de calor e destino do lixo urbano",
+    "habilidade_bncc": null,
+    "nivel_conteudo": "Y10",
+    "bncc_conferida": false
+  },
+  {
+    "tema_id": "GEO.URB.REDE",
+    "materia": "Geografia",
+    "eixo": "Geografia Urbana",
+    "tema": "Nomenclatura urbana",
+    "subtema": "Cidades espontâneas e planejadas, rede e hierarquia, conurbação, metrópoles, megacidades e megalópoles",
+    "habilidade_bncc": null,
+    "nivel_conteudo": "Y10",
+    "bncc_conferida": false
+  },
+  {
+    "tema_id": "GEO.IND.REV",
+    "materia": "Geografia",
+    "eixo": "Geografia das Indústrias",
+    "tema": "Revoluções industriais",
+    "subtema": "Características e consequências das revoluções industriais",
+    "habilidade_bncc": null,
+    "nivel_conteudo": "Y10",
+    "bncc_conferida": false
+  },
+  {
+    "tema_id": "GEO.IND.CAP",
+    "materia": "Geografia",
+    "eixo": "Geografia das Indústrias",
+    "tema": "Fases do capitalismo",
+    "subtema": "Capitalismo comercial, industrial, financeiro e global",
+    "habilidade_bncc": null,
+    "nivel_conteudo": "Y10",
+    "bncc_conferida": false
+  },
+  {
+    "tema_id": "GEO.IND.ORG",
+    "materia": "Geografia",
+    "eixo": "Geografia das Indústrias",
+    "tema": "Organização da produção",
+    "subtema": "Taylorismo, fordismo, toyotismo e volvismo",
+    "habilidade_bncc": null,
+    "nivel_conteudo": "Y10",
+    "bncc_conferida": false
   }
 ]

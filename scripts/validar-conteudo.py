@@ -45,9 +45,11 @@ for m in d["missoes"]:
             if sum(1 for o in p["opcoes"] if o.get("ok")) != 1: erros.append(f"{mid}: par sem 1 ok")
     for q in m.get("questoes", []):
         qid = q["questao_id"]; ids.append(qid)
-        if len(q["alternativas"]) != 4: erros.append(f"{qid}: alternativas")
-        if not (0 <= q["correta"] < 4): erros.append(f"{qid}: correta")
-        L = [len(a) for a in q["alternativas"]]; c = L[q["correta"]]; outros = max(L[i] for i in range(4) if i != q["correta"])
+        if q.get("tipo") == "aberta": continue  # sem alternativas; o build valida checklist e modelo
+        n_alt = 5 if d.get("perfil") == "y10" else 4
+        if len(q["alternativas"]) != n_alt: erros.append(f"{qid}: alternativas (esperadas {n_alt})")
+        if not (0 <= q["correta"] < n_alt): erros.append(f"{qid}: correta")
+        L = [len(a) for a in q["alternativas"]]; c = L[q["correta"]]; outros = max(L[i] for i in range(n_alt) if i != q["correta"])
         if c > 1.35 * outros: avisos.append(f"{qid}: correta {c} chars vs maior distrator {outros}")
         if nfr(q["enunciado"]) > 2: avisos.append(f"{qid}: enunciado com {nfr(q['enunciado'])} frases")
         if q["enunciado"].count("<mark>") != 1: avisos.append(f"{qid}: {q['enunciado'].count('<mark>')} marks")

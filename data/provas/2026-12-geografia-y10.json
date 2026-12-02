@@ -1,0 +1,1008 @@
+{
+  "prova_id": "2026-12-geografia-y10",
+  "titulo": "Geografia: cidades e indústria",
+  "materia": "Geografia",
+  "perfil": "y10",
+  "alunas": [
+    "Manuela",
+    "Marco (teste)",
+    "Fernanda (teste)"
+  ],
+  "escola": "PD",
+  "ano_aluna": "Y10",
+  "nivel_conteudo": "Y10",
+  "bimestre": "4",
+  "contexto": "prova",
+  "criado_em": "2026-12-02",
+  "origem": "Roteiro de estudos de Geografia do 2º semestre (Geografia Urbana: nomenclatura, problemas sociais e ambientais; Geografia das Indústrias: revoluções industriais, fases do capitalismo, organização da produção) e apostilas de urbanização e industrialização da escola. Estímulos escritos para esta atividade.",
+  "observacao": "Perfil y10: 5 alternativas (A–E) e questões abertas com resposta-modelo e autoavaliação local (não vão à planilha). Cada sessão sorteia 4 questões fechadas por missão e aplica a aberta no fim.",
+  "capitulos": [
+    {
+      "capitulo_id": "cap-cidades",
+      "titulo": "Cidades",
+      "funcao": "Aula, ferramenta e desafios de Geografia Urbana, com foco em separar conceitos vizinhos.",
+      "contexto": "prova",
+      "recuperacao": {
+        "pergunta": "Sem olhar nada: qual pista separa favelização de gentrificação?",
+        "referencia": "O sentido do movimento das pessoas. Na favelização, quem não pode pagar ocupa terreno sem infraestrutura, em geral em área de risco. Na gentrificação, a área popular valoriza e os moradores de baixa renda saem."
+      }
+    }
+  ],
+  "missoes": [
+    {
+      "missao_id": "moradia",
+      "capitulo_id": "cap-cidades",
+      "icone": "🏘️",
+      "titulo": "Quem mora aqui?",
+      "subtitulo": "Favela, cortiço e gentrificação a partir da situação",
+      "eixo": "Geografia Urbana",
+      "tema_id": "GEO.URB.MORADIA",
+      "subtema": "Favela, favelização, cortiço e gentrificação",
+      "habilidade_bncc": null,
+      "ferramenta": "investigar",
+      "sorteio": {
+        "dificuldades": [
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      "regra": "<b>Favela:</b> casas erguidas pelos moradores em terreno ocupado, em geral em área de risco.<br><b>Cortiço:</b> imóvel antigo no centro degradado, subdividido entre famílias.<br><b>Gentrificação:</b> área popular revitalizada; os antigos moradores de baixa renda saem.<br><b>Verticalização:</b> prédios mais altos (forma), sem dizer quem sai.",
+      "aula": {
+        "corpo": "<p>Na prova, o nome do conceito quase nunca vem escrito. Vem uma situação: um texto, um mapa, uma tirinha. O trabalho é achar a <b>pista que decide</b> entre conceitos parecidos.</p><div class=\"lesson-box\"><strong>Favela e favelização</strong>Favela é a ocupação de terreno alheio, em geral público e em área de risco (encosta, margem de córrego), com casas erguidas pelos moradores e pouca infraestrutura. <b>Favelização</b> é o crescimento dessas ocupações. Pista: casa erguida pelos moradores, em terreno ocupado.</div><div class=\"lesson-box\"><strong>Cortiço</strong>Imóvel antigo, em área central degradada, dividido em cômodos alugados a famílias diferentes, com banheiro e tanque de uso comum. Pista: imóvel antigo, no centro degradado, dividido entre famílias (em geral por aluguel).</div><div class=\"lesson-box\"><strong>Gentrificação</strong>Uma área popular é revitalizada (reforma, comércio, transporte), valoriza, e os moradores de baixa renda <b>saem</b> porque não conseguem mais pagar. Pista: quem chega tem mais renda do que quem sai.</div><h3>Hora de decidir · Qual é o processo?</h3>",
+        "fechamento": "<div class=\"lesson-box\"><strong>A pergunta que decide:</strong> o que está acontecendo com quem mora ali? Ocupa terreno em área de risco: favela. Divide um imóvel antigo do centro: cortiço. Sai porque o bairro valorizou: gentrificação. \"Desigualdade\" sozinha não responde à questão: é a causa de fundo das três.</div>"
+      },
+      "dados": {
+        "instrucao": "Leia a situação, escolha o processo e confirme. Depois, confira qual pista decidia.",
+        "exemplos": [
+          {
+            "contexto": "Numa rua do centro antigo, um sobrado de 1920 tem <b>onze campainhas</b> na porta. Lá dentro, cada família aluga um quarto; o banheiro do corredor é de todos.",
+            "pergunta": "Qual conceito explica essa situação?",
+            "alternativas": [
+              "Cortiço",
+              "Favela",
+              "Gentrificação"
+            ],
+            "correta": 0,
+            "explicacao": "Imóvel antigo, no centro, dividido em cômodos de aluguel com banheiro comum: cortiço. Não é favela porque ninguém ocupou terreno nem construiu a casa. Não é gentrificação porque ninguém de renda maior chegou."
+          },
+          {
+            "contexto": "Uma vila de pescadores perto da praia ganha calçadão, hotel e restaurantes. As casas são compradas por gente de fora, e as famílias de pescadores <b>vão morar longe do mar</b>.",
+            "pergunta": "Qual processo a situação mostra?",
+            "alternativas": [
+              "Favelização",
+              "Gentrificação",
+              "Cortiço"
+            ],
+            "correta": 1,
+            "explicacao": "A área melhorou, valorizou, e os antigos moradores saíram: gentrificação. A pista é a direção do movimento: quem chega tem mais renda do que quem sai."
+          },
+          {
+            "contexto": "Num morro sem rua asfaltada, perto de uma avenida com fábricas, famílias erguem <b>a própria casa</b> num terreno da prefeitura. Não há rede de esgoto, e a encosta desliza em chuvas fortes.",
+            "pergunta": "Qual processo a situação mostra?",
+            "alternativas": [
+              "Gentrificação",
+              "Cortiço",
+              "Favelização"
+            ],
+            "correta": 2,
+            "explicacao": "Ocupação de terreno público, em área de risco, com casa autoconstruída e sem infraestrutura: favelização. Ninguém saiu por valorização (não é gentrificação) e não há imóvel antigo dividido (não é cortiço)."
+          }
+        ]
+      },
+      "questoes": [
+        {
+          "questao_id": "GEO.URB.MORADIA.Q1",
+          "enunciado": "Num prédio antigo e malconservado do centro histórico de uma capital, cada apartamento foi dividido em quartos, e em cada quarto vive uma família diferente. Essa forma de moradia é chamada de:",
+          "figura": null,
+          "alternativas": [
+            "cortiço",
+            "favela",
+            "conjunto habitacional",
+            "loteamento na periferia",
+            "condomínio fechado"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Repare onde fica, se o imóvel é novo ou antigo e como o espaço foi dividido.",
+          "explicacao": "Imóvel antigo, área central degradada e espaço subdividido entre famílias: cortiço. Favela seria casa erguida pelos moradores em terreno ocupado; conjunto habitacional e loteamento são moradias novas, planejadas, em geral na periferia."
+        },
+        {
+          "questao_id": "GEO.URB.MORADIA.Q2",
+          "enunciado": "Uma encosta sujeita a deslizamentos foi ocupada, ao longo de vinte anos, por casas construídas pelos próprios moradores, sem rede de esgoto e sem escritura do terreno. A situação descreve:",
+          "figura": null,
+          "alternativas": [
+            "uma favela em área de risco",
+            "um cortiço em área central degradada",
+            "a gentrificação de um bairro popular",
+            "a formação de uma região metropolitana",
+            "o crescimento de uma cidade planejada"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Quem construiu as casas, e em que tipo de terreno?",
+          "explicacao": "Ocupação de terreno sem título, em área de risco, com casas autoconstruídas e sem infraestrutura: favela. O cortiço é um imóvel antigo do centro dividido em cômodos; a gentrificação é a saída de moradores por valorização."
+        },
+        {
+          "questao_id": "GEO.URB.MORADIA.Q3",
+          "enunciado": "Em qual das situações abaixo há <b>gentrificação</b>?",
+          "figura": null,
+          "alternativas": [
+            "Depois da reforma da praça e da estação, os aluguéis sobem e as famílias de décadas vão para longe.",
+            "Um bairro popular cresce com novas casas autoconstruídas na margem de um córrego.",
+            "Os aluguéis sobem um pouco com a reforma, mas os mesmos moradores continuam no bairro.",
+            "Duas cidades vizinhas crescem até que suas manchas urbanas se encontram.",
+            "Um sobrado antigo do centro é dividido em quartos alugados a várias famílias."
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Procure a alternativa em que muda <b>quem mora</b> ali, e por causa de quê.",
+          "explicacao": "Gentrificação é a troca de moradores puxada pela valorização: a reforma encarece o bairro, e quem morava ali há décadas sai. Se os mesmos moradores continuam, não há gentrificação; manchas que se encontram é conurbação; quarto alugado em sobrado é cortiço; casa autoconstruída na margem é favelização."
+        },
+        {
+          "questao_id": "GEO.URB.MORADIA.Q4",
+          "enunciado": "Leia o trecho de uma reportagem fictícia:<br><i>\"Depois da reforma da praça e da chegada de uma estação de metrô, o aluguel médio do bairro subiu 60% em cinco anos. Abriram cafés e lojas de design. Muitas famílias que viviam ali havia décadas foram para bairros mais distantes.\"</i><br>Qual processo e qual pista do texto o comprovam?",
+          "figura": null,
+          "alternativas": [
+            "Gentrificação: a valorização do bairro levou os moradores antigos a sair.",
+            "Favelização: famílias pobres passaram a ocupar áreas sem infraestrutura.",
+            "Verticalização: a chegada do metrô aumentou a altura dos prédios.",
+            "Cortiço: as casas antigas foram divididas em cômodos de aluguel.",
+            "Desigualdade social: a cidade concentra moradores ricos e pobres."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "O texto conta três coisas em ordem: o que melhorou, o que subiu e quem foi embora.",
+          "explicacao": "Melhoria, aluguel em alta e saída de quem morava ali: gentrificação. \"Desigualdade social\" está ligada ao tema, mas não nomeia o processo; numa discursiva, essa resposta fica no máximo em 25% e pode zerar. O texto não fala de prédios altos nem de ocupação de terreno.",
+          "passos": [
+            "Sublinhe o que mudou no bairro.",
+            "Sublinhe o que aconteceu com o preço da moradia.",
+            "Sublinhe quem saiu e por quê.",
+            "Qual conceito une essas três pistas?"
+          ]
+        },
+        {
+          "questao_id": "GEO.URB.MORADIA.Q5",
+          "enunciado": "Entre 1970 e 1990, a população de uma cidade industrial triplicou com a chegada de migrantes. Sem renda para comprar ou alugar casa perto das fábricas, muitas famílias ocuparam margens de córregos e morros próximos, sem saneamento. Qual processo de <b>moradia</b> o texto descreve?",
+          "figura": null,
+          "alternativas": [
+            "favelização",
+            "gentrificação",
+            "conurbação",
+            "êxodo rural",
+            "verticalização"
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "A pergunta é sobre moradia. Onde as famílias foram morar, e por quê?",
+          "explicacao": "Crescimento rápido da população e renda insuficiente levam à ocupação de áreas de risco sem saneamento: favelização. A chegada de migrantes é a causa; o texto nem diz se vieram do campo, e êxodo rural é migração, não forma de moradia. Gentrificação seria o contrário: valorização e saída de quem tem baixa renda."
+        },
+        {
+          "questao_id": "GEO.URB.MORADIA.Q6",
+          "enunciado": "Um colega afirma: \"Cortiço e favela são a mesma coisa: moradia de gente pobre.\" Qual correção é mais precisa?",
+          "figura": null,
+          "alternativas": [
+            "Cortiço é imóvel antigo do centro dividido entre famílias; favela, casas erguidas em terreno ocupado.",
+            "Cortiço é ocupação em área de risco na periferia; favela é imóvel antigo dividido no centro.",
+            "As duas são terrenos ocupados; a diferença é que no cortiço as casas costumam ser maiores.",
+            "Cortiço é a favela depois de urbanizada, com ruas, água e esgoto ligados pela prefeitura.",
+            "Cortiço é moradia de aluguel de luxo no centro; favela é moradia precária na periferia."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Compare onde cada uma fica (centro degradado ou área de risco) e que tipo de construção é (imóvel antigo subdividido ou casas erguidas pelos moradores).",
+          "explicacao": "O critério é a localização e o tipo de construção: o cortiço é um imóvel antigo, no centro degradado, subdividido entre famílias (em geral por aluguel); a favela é um conjunto de casas erguidas pelos moradores em terreno ocupado, em geral em área de risco. Trocar as duas localizações é o erro mais comum."
+        },
+        {
+          "questao_id": "GEO.URB.MORADIA.Q7",
+          "enunciado": "Moradores de um bairro dizem a um jornal: <i>\"Agora tem ciclovia, parque e iluminação. Pena que a gente não consegue mais pagar para morar aqui.\"</i> A fala descreve qual processo, e por quê?",
+          "figura": null,
+          "alternativas": [
+            "Gentrificação: as melhorias encarecem o bairro, e quem morava ali não consegue mais ficar.",
+            "Favelização: as melhorias atraem ocupações para áreas sem infraestrutura do bairro.",
+            "Verticalização: as melhorias trazem prédios altos, que tiram o espaço dos moradores.",
+            "Cortiço: com as melhorias, as casas antigas passam a ser divididas em quartos.",
+            "Desigualdade social: a cidade continua com ricos e pobres em bairros separados."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "A fala tem duas partes: o que ficou melhor e o que ficou impossível. Qual processo junta as duas?",
+          "explicacao": "Os benefícios da revitalização chegam, mas o custo de morar sobe e os antigos moradores saem: gentrificação. Por isso a apostila fala em \"expulsão\" dos moradores de baixa renda. A fala não menciona prédios altos nem ocupação de terreno."
+        },
+        {
+          "questao_id": "GEO.URB.MORADIA.Q8",
+          "enunciado": "Um bairro operário perto do centro tem casarões divididos em cômodos de aluguel. A prefeitura reforma as ruas, uma construtora compra os casarões e os transforma em apartamentos amplos. Três anos depois, quase nenhum dos antigos inquilinos mora ali. Qual sequência descreve o que aconteceu?",
+          "figura": null,
+          "alternativas": [
+            "cortiço, depois gentrificação",
+            "favela, depois gentrificação",
+            "gentrificação, depois cortiço",
+            "favelização, depois verticalização",
+            "cortiço, depois verticalização"
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Separe o texto em antes e depois. Classifique cada momento sozinho.",
+          "explicacao": "Antes: casarões antigos do centro divididos em cômodos de aluguel, ou seja, cortiço. Depois: reforma, valorização e saída dos inquilinos, ou seja, gentrificação. Não é verticalização: os casarões foram reaproveitados, não trocados por prédios altos, e o que define o processo é quem saiu.",
+          "passos": [
+            "Como era a moradia antes da reforma?",
+            "O que mudou no bairro?",
+            "Quem saiu, e por quê?"
+          ]
+        },
+        {
+          "questao_id": "GEO.URB.MORADIA.Q9",
+          "enunciado": "Por que a favelização costuma avançar sobre encostas, margens de córregos e áreas de mananciais?",
+          "figura": null,
+          "alternativas": [
+            "Porque o risco ou a proteção ambiental afastam o mercado imobiliário, e esses terrenos sobram para quem não pode pagar.",
+            "Porque o plano diretor reserva essas áreas para habitação popular, com infraestrutura completa desde o início.",
+            "Porque a gentrificação valoriza essas áreas primeiro, o que atrai para elas as famílias de baixa renda.",
+            "Porque são os terrenos mais caros da cidade, procurados por famílias que preferem morar perto da natureza.",
+            "Porque a desigualdade social faz a cidade crescer sempre na direção das áreas mais altas do relevo."
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Pense em quem mais quer comprar esses terrenos, e por que não quer.",
+          "explicacao": "O mercado imobiliário não disputa terrenos de risco ou protegidos, então eles sobram para quem não consegue pagar aluguel ou comprar terreno. O resultado junta dois problemas: risco para os moradores (deslizamento, enchente) e dano ambiental (ocupação de mananciais).",
+          "passos": [
+            "O que essas três áreas têm em comum para quem constrói e vende imóveis?",
+            "Se o mercado não disputa o terreno, quem consegue chegar até ele?",
+            "Então, por que a ocupação avança justamente ali?"
+          ]
+        },
+        {
+          "questao_id": "GEO.URB.MORADIA.A1",
+          "tipo": "aberta",
+          "enunciado": "Leia:<br><i>\"Rosa trabalha como diarista num bairro de prédios de alto padrão. O aluguel ali custa mais do que ela ganha no mês. Por isso, há doze anos ela mora a poucas quadras do trabalho, numa encosta à beira de um córrego, onde dezenas de famílias levantaram as próprias casas. Na época das chuvas, a água invade as casas mais baixas, e o esgoto corre a céu aberto.\"</i><br><b>Identifique o processo urbano descrito e explique uma causa e uma consequência dele, usando dois elementos do texto.</b>",
+          "figura": null,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Comece pelo nome do processo. Depois, use uma frase do texto para a causa e outra para a consequência.",
+          "passos": [
+            "Conceito: qual processo urbano é esse?",
+            "Evidência: copie uma pista do texto que comprova.",
+            "Causa: por que a família foi morar ali? Use o texto.",
+            "Consequência: o que isso causa para os moradores? Use o texto."
+          ],
+          "checklist": [
+            "Nomeei o processo (favelização / formação de favela), não só \"desigualdade\".",
+            "Usei dois elementos do texto como evidência (encosta à beira do córrego, casas levantadas pelas famílias, esgoto a céu aberto).",
+            "Expliquei uma causa com base no texto (aluguel perto do trabalho maior que a renda).",
+            "Dei uma consequência ligada ao texto (enchente, esgoto a céu aberto, risco à saúde).",
+            "Liguei causa, processo e consequência com conectivos (porque, por isso, como consequência)."
+          ],
+          "modelo": "O texto descreve a <b>favelização</b>. Rosa não consegue pagar o aluguel do bairro onde trabalha, porque o custo é maior que a renda; por isso mora numa <b>encosta à beira de um córrego</b>, onde as famílias <b>levantaram as próprias casas</b>. Essa área de risco sobra para quem tem baixa renda porque o mercado imobiliário não a disputa, mesmo estando perto de um bairro rico. Como consequência, os moradores vivem sem infraestrutura: as casas alagam nas chuvas e o esgoto corre a céu aberto, o que expõe as famílias a doenças.",
+          "comentario": "Repare na estrutura: conceito, evidência do texto, mecanismo (por que ali) e consequência. Favela perto de bairro rico não é gentrificação: ninguém saiu por valorização; quem tem baixa renda é que ficou na área que sobrou. Responder só \"desigualdade social\" fica no tema, mas não nomeia o processo: no máximo 25%, e pode zerar. \"Segregação socioespacial\" é uma ideia relacionada, mas não substitui o nome do processo."
+        }
+      ]
+    },
+    {
+      "missao_id": "ar",
+      "capitulo_id": "cap-cidades",
+      "icone": "🌡️",
+      "titulo": "Para que lado olhar?",
+      "subtitulo": "Inversão térmica e ilha de calor",
+      "eixo": "Geografia Urbana",
+      "tema_id": "GEO.URB.AMB",
+      "subtema": "Inversão térmica e ilha de calor",
+      "habilidade_bncc": null,
+      "ferramenta": "investigar",
+      "sorteio": {
+        "dificuldades": [
+          1,
+          2,
+          3
+        ]
+      },
+      "regra": "<b>Inversão térmica:</b> compare as camadas de ar de baixo para cima. Ar quente acima de ar frio junto ao solo.<br><b>Ilha de calor:</b> compare o centro com a periferia e o campo. Centro mais quente.",
+      "aula": {
+        "corpo": "<p>Inversão térmica e ilha de calor falam de temperatura e poluição na cidade, por isso se confundem. A pista que decide é a <b>direção da comparação</b>: de baixo para cima, nas camadas de ar, ou do centro para a borda da cidade.</p><div class=\"lesson-box\"><strong>Inversão térmica: olhe para cima</strong>Em geral, o ar junto ao solo é o mais quente: ele sobe e leva a poluição para o alto. Na inversão, uma camada de ar quente fica <b>acima</b> de uma camada de ar frio junto ao solo. O ar frio, mais denso, não sobe. É mais comum em manhãs frias de inverno, com pouco vento.</div><div class=\"lesson-box\"><strong>Ilha de calor: olhe de lado</strong>Compare o centro com a zona rural. Asfalto e concreto acumulam calor, há pouca vegetação e muitos veículos. Resultado: o centro fica alguns graus mais quente que a periferia e o campo, em qualquer estação.</div><h3>Hora de decidir · Para que lado olhar?</h3>",
+        "fechamento": "<div class=\"lesson-box\"><strong>A pergunta que decide:</strong> a comparação é vertical ou horizontal? Camadas de ar empilhadas, com a quente acima da fria: inversão térmica. Centro mais quente que a borda: ilha de calor. As duas podem acontecer na mesma cidade e as duas pioram o ar, mas por mecanismos diferentes.</div>"
+      },
+      "dados": {
+        "instrucao": "Observe o gráfico, decida para que lado a comparação foi feita e escolha o fenômeno.",
+        "exemplos": [
+          {
+            "contexto": "Uma sonda mediu a temperatura do ar em várias altitudes sobre uma cidade, às 6h de um dia de julho.",
+            "pergunta": "Qual fenômeno o perfil mostra?",
+            "alternativas": [
+              "Inversão térmica",
+              "Ilha de calor",
+              "Circulação normal do ar"
+            ],
+            "correta": 0,
+            "explicacao": "A comparação é vertical, e a camada quente está no meio, acima do ar frio junto ao solo: inversão térmica. A fumaça sobe, bate na camada quente e volta.",
+            "figura": {
+              "tipo": "svg",
+              "conteudo": "<svg viewBox='0 0 320 200' width='100%' role='img' aria-label='Perfil vertical: ar frio junto ao solo, camada de ar quente acima e ar frio no alto; a fumaça sobe, bate na camada quente e volta'><rect width='320' height='200' fill='#ffffff'/><rect x='30' y='10' width='290' height='45' fill='#dbeafe'/><text x='312' y='37.5' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end'>ar frio</text><rect x='30' y='55' width='290' height='40' fill='#fde2c8'/><text x='312' y='80' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end'>ar quente</text><rect x='30' y='95' width='290' height='65' fill='#dbeafe'/><text x='312' y='132.5' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end'>ar frio</text><line x1='18' y1='158' x2='18' y2='14' stroke='#475569' stroke-width='1.5'/><path d='M13 20 L18 10 L23 20' fill='none' stroke='#475569' stroke-width='1.5'/><text x='8' y='90' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' transform='rotate(-90 8 90)' text-anchor='middle' font-size='11'>altitude</text><rect x='30' y='100' width='290' height='60' fill='#6b7280' opacity='0.25'/><rect x='40' y='132' width='18' height='28' fill='#64748b'/><rect x='62' y='120' width='18' height='40' fill='#64748b'/><rect x='86' y='138' width='18' height='22' fill='#64748b'/><rect x='108' y='126' width='18' height='34' fill='#64748b'/><rect x='132' y='134' width='18' height='26' fill='#64748b'/><rect x='160' y='112' width='8' height='48' fill='#475569'/><path d='M164 110 C164 100 172 97 188 97 C204 97 214 102 220 110 C226 118 240 122 258 124' fill='none' stroke='#374151' stroke-width='3' stroke-dasharray='5 4'/><line x1='30' y1='160' x2='320' y2='160' stroke='#334155' stroke-width='2'/><text x='34' y='178' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' font-size='11'>cidade</text></svg>",
+              "legenda": "Perfil vertical do ar sobre a cidade às 6h (esquema)"
+            }
+          },
+          {
+            "contexto": "Estudantes mediram a temperatura do ar perto do solo, às 21h, num trajeto da zona rural até o centro e de volta ao campo.",
+            "pergunta": "Qual fenômeno o perfil mostra?",
+            "alternativas": [
+              "Inversão térmica",
+              "Ilha de calor"
+            ],
+            "correta": 1,
+            "explicacao": "A comparação é horizontal, do campo ao centro, e o centro está mais quente: ilha de calor. Não há nenhuma informação sobre camadas de ar em altitude.",
+            "figura": {
+              "tipo": "svg",
+              "conteudo": "<svg viewBox='0 0 340 210' width='100%' role='img' aria-label='Perfil horizontal da temperatura do ar, da zona rural ao centro da cidade: a temperatura sobe em direção ao centro, onde os prédios são mais altos; setas mostram o vento indo da periferia para o centro'><rect width='340' height='210' fill='#ffffff'/><path d='M20 112 C70 110 95 100 120 78 C140 60 200 60 220 78 C245 100 270 110 320 112' fill='none' stroke='#dc2626' stroke-width='3'/><text x='20' y='104' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' font-size='11'>24 °C</text><text x='170' y='52' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='middle' font-size='11' font-weight='700'>30 °C</text><text x='320' y='104' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end' font-size='11'>24 °C</text><rect x='22' y='164' width='18' height='6' fill='#94a3b8'/><rect x='47' y='162' width='18' height='8' fill='#94a3b8'/><rect x='72' y='158' width='18' height='12' fill='#94a3b8'/><rect x='97' y='150' width='18' height='20' fill='#94a3b8'/><rect x='122' y='136' width='18' height='34' fill='#64748b'/><rect x='147' y='118' width='18' height='52' fill='#64748b'/><rect x='172' y='110' width='18' height='60' fill='#64748b'/><rect x='197' y='122' width='18' height='48' fill='#64748b'/><rect x='222' y='140' width='18' height='30' fill='#64748b'/><rect x='247' y='152' width='18' height='18' fill='#94a3b8'/><rect x='272' y='160' width='18' height='10' fill='#94a3b8'/><rect x='297' y='163' width='18' height='7' fill='#94a3b8'/><rect x='0' y='170' width='340' height='4' fill='#334155'/><path d='M30 186 L95 186 M85 181 L95 186 L85 191' fill='none' stroke='#2563eb' stroke-width='2'/><path d='M310 186 L245 186 M255 181 L245 186 L255 191' fill='none' stroke='#2563eb' stroke-width='2'/><text x='30' y='204' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' font-size='11'>zona rural</text><text x='170' y='204' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='middle' font-size='11'>centro</text><text x='310' y='204' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end' font-size='11'>zona rural</text><text x='170' y='20' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='middle' font-size='11' fill='#475569'>temperatura do ar perto do solo (valores ilustrativos)</text></svg>",
+              "legenda": "Temperatura perto do solo, da zona rural ao centro (esquema)"
+            }
+          },
+          {
+            "contexto": "Ao meio-dia de um dia de verão com sol forte, a sonda repetiu a medição em altitude sobre a mesma cidade.",
+            "pergunta": "Qual fenômeno o perfil mostra?",
+            "alternativas": [
+              "Inversão térmica",
+              "Circulação normal do ar",
+              "Ilha de calor"
+            ],
+            "correta": 1,
+            "explicacao": "O ar mais quente está junto ao solo e esfria com a altitude: é a situação normal. O ar de baixo sobe e leva a fumaça embora. Inversão seria uma camada quente acima de ar frio.",
+            "figura": {
+              "tipo": "svg",
+              "conteudo": "<svg viewBox='0 0 320 200' width='100%' role='img' aria-label='Perfil vertical: ar quente junto ao solo e ar cada vez mais frio para cima; a fumaça sobe e se dispersa'><rect width='320' height='200' fill='#ffffff'/><rect x='30' y='10' width='290' height='50' fill='#bfdbfe'/><text x='312' y='40' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end'>ar mais frio</text><rect x='30' y='60' width='290' height='50' fill='#dbeafe'/><text x='312' y='90' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end'>ar frio</text><rect x='30' y='110' width='290' height='50' fill='#fde2c8'/><text x='312' y='140' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end'>ar quente</text><line x1='18' y1='158' x2='18' y2='14' stroke='#475569' stroke-width='1.5'/><path d='M13 20 L18 10 L23 20' fill='none' stroke='#475569' stroke-width='1.5'/><text x='8' y='90' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' transform='rotate(-90 8 90)' text-anchor='middle' font-size='11'>altitude</text><rect x='40' y='132' width='18' height='28' fill='#64748b'/><rect x='62' y='120' width='18' height='40' fill='#64748b'/><rect x='86' y='138' width='18' height='22' fill='#64748b'/><rect x='108' y='126' width='18' height='34' fill='#64748b'/><rect x='132' y='134' width='18' height='26' fill='#64748b'/><rect x='160' y='112' width='8' height='48' fill='#475569'/><path d='M164 110 C160 80 176 50 168 14' fill='none' stroke='#374151' stroke-width='3' stroke-dasharray='5 4'/><path d='M162 22 L168 10 L174 22' fill='none' stroke='#374151' stroke-width='2'/><line x1='30' y1='160' x2='320' y2='160' stroke='#334155' stroke-width='2'/><text x='34' y='178' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' font-size='11'>cidade</text></svg>",
+              "legenda": "Perfil vertical do ar sobre a cidade ao meio-dia (esquema)"
+            }
+          }
+        ]
+      },
+      "questoes": [
+        {
+          "questao_id": "GEO.URB.AMB.Q1",
+          "enunciado": "Numa manhã fria e sem vento, a fumaça das chaminés de uma cidade sobe poucas dezenas de metros, para e se espalha numa faixa cinzenta logo acima dos prédios. Que fenômeno explica a cena?",
+          "figura": null,
+          "alternativas": [
+            "inversão térmica",
+            "ilha de calor",
+            "efeito estufa",
+            "chuva ácida",
+            "brisa marítima"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "A fumaça para de subir a certa altura. O que impede o ar de continuar subindo?",
+          "explicacao": "A fumaça para porque encontra uma camada de ar mais quente acima do ar frio junto ao solo: inversão térmica. Ilha de calor compara o centro com o campo; efeito estufa é o aquecimento da atmosfera do planeta inteiro."
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q2",
+          "enunciado": "Na mesma noite, um termômetro numa avenida asfaltada do centro de uma metrópole marca 29 °C, e outro, num sítio a 35 km dali, marca 23 °C. A diferença ilustra:",
+          "figura": null,
+          "alternativas": [
+            "a ilha de calor",
+            "a inversão térmica",
+            "o aquecimento global",
+            "o efeito estufa",
+            "a chuva ácida"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Os dois termômetros estão na mesma altura, em lugares diferentes. A comparação é vertical ou horizontal?",
+          "explicacao": "Comparação horizontal, centro mais quente que o campo: ilha de calor. A inversão térmica compara camadas de ar em altitude. Aquecimento global e efeito estufa são fenômenos do planeta, e não explicam a diferença entre dois pontos da mesma região."
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q3",
+          "enunciado": "O esquema mostra o perfil do ar sobre uma cidade industrial numa madrugada de inverno. O que acontece com a poluição nessa situação, e por quê?",
+          "figura": {
+            "tipo": "svg",
+            "conteudo": "<svg viewBox='0 0 320 200' width='100%' role='img' aria-label='Perfil vertical: ar frio junto ao solo, camada de ar quente acima e ar frio no alto; a fumaça sobe, bate na camada quente e volta'><rect width='320' height='200' fill='#ffffff'/><rect x='30' y='10' width='290' height='45' fill='#dbeafe'/><text x='312' y='37.5' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end'>ar frio</text><rect x='30' y='55' width='290' height='40' fill='#fde2c8'/><text x='312' y='80' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end'>ar quente</text><rect x='30' y='95' width='290' height='65' fill='#dbeafe'/><text x='312' y='132.5' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end'>ar frio</text><line x1='18' y1='158' x2='18' y2='14' stroke='#475569' stroke-width='1.5'/><path d='M13 20 L18 10 L23 20' fill='none' stroke='#475569' stroke-width='1.5'/><text x='8' y='90' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' transform='rotate(-90 8 90)' text-anchor='middle' font-size='11'>altitude</text><rect x='30' y='100' width='290' height='60' fill='#6b7280' opacity='0.25'/><rect x='40' y='132' width='18' height='28' fill='#64748b'/><rect x='62' y='120' width='18' height='40' fill='#64748b'/><rect x='86' y='138' width='18' height='22' fill='#64748b'/><rect x='108' y='126' width='18' height='34' fill='#64748b'/><rect x='132' y='134' width='18' height='26' fill='#64748b'/><rect x='160' y='112' width='8' height='48' fill='#475569'/><path d='M164 110 C164 100 172 97 188 97 C204 97 214 102 220 110 C226 118 240 122 258 124' fill='none' stroke='#374151' stroke-width='3' stroke-dasharray='5 4'/><line x1='30' y1='160' x2='320' y2='160' stroke='#334155' stroke-width='2'/><text x='34' y='178' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' font-size='11'>cidade</text></svg>",
+            "legenda": "Perfil vertical do ar sobre a cidade (esquema)"
+          },
+          "alternativas": [
+            "Fica perto do solo, porque o ar frio de baixo é mais denso e não atravessa a camada quente.",
+            "Sobe e se dispersa, porque o ar junto ao solo é o mais quente e, mais leve, sobe.",
+            "Vai para a zona rural, porque o centro da cidade fica mais quente que a periferia.",
+            "Fica perto do solo, porque o asfalto aquecido empurra o ar quente para baixo.",
+            "Some ao subir, porque a camada de ar quente no alto queima os poluentes."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Leia o esquema de baixo para cima. Qual camada está junto ao solo, e qual vem logo acima?",
+          "explicacao": "Junto ao solo há ar frio, e acima dele uma camada quente. O ar frio, mais denso, não sobe, e a poluição fica retida perto do chão. Atenção à alternativa do asfalto: o calor do asfalto é a ilha de calor, outro fenômeno; misturar os dois é o erro mais comum."
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q4",
+          "enunciado": "Um estudante escreveu numa prova: <i>\"Na inversão térmica, o asfalto esquenta o ar, que sobe e prende a poluição em cima da cidade.\"</i> Qual é o problema da resposta?",
+          "figura": null,
+          "alternativas": [
+            "Descreveu a ilha de calor: na inversão, há ar quente no alto, acima de ar frio junto ao solo.",
+            "Nenhum: na inversão, o calor do asfalto é a principal causa da poluição retida.",
+            "Trocou a estação: a inversão é típica do verão, quando o asfalto esquenta mais.",
+            "Confundiu com o efeito estufa: na inversão, os gases retêm o calor do Sol no ar.",
+            "Esqueceu o vento: na inversão, o vento sopra do campo para o centro com a poluição."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "conceitual",
+          "dica": "\"Asfalto esquenta o ar\" pertence a qual dos dois fenômenos?",
+          "explicacao": "O estudante juntou o mecanismo da ilha de calor (asfalto e concreto aquecendo o ar) com o nome da inversão. Na inversão, o problema é a ordem das camadas: ar quente em cima, ar frio embaixo, e o ar de baixo não sobe."
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q5",
+          "enunciado": "O esquema mostra a temperatura do ar perto do solo, da zona rural ao centro de uma metrópole. Que efeito esse padrão costuma ter sobre a circulação do ar na região?",
+          "figura": {
+            "tipo": "svg",
+            "conteudo": "<svg viewBox='0 0 340 210' width='100%' role='img' aria-label='Perfil horizontal da temperatura do ar, da zona rural ao centro da cidade: a temperatura sobe em direção ao centro, onde os prédios são mais altos; setas mostram o vento indo da periferia para o centro'><rect width='340' height='210' fill='#ffffff'/><path d='M20 112 C70 110 95 100 120 78 C140 60 200 60 220 78 C245 100 270 110 320 112' fill='none' stroke='#dc2626' stroke-width='3'/><text x='20' y='104' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' font-size='11'>24 °C</text><text x='170' y='52' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='middle' font-size='11' font-weight='700'>30 °C</text><text x='320' y='104' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end' font-size='11'>24 °C</text><rect x='22' y='164' width='18' height='6' fill='#94a3b8'/><rect x='47' y='162' width='18' height='8' fill='#94a3b8'/><rect x='72' y='158' width='18' height='12' fill='#94a3b8'/><rect x='97' y='150' width='18' height='20' fill='#94a3b8'/><rect x='122' y='136' width='18' height='34' fill='#64748b'/><rect x='147' y='118' width='18' height='52' fill='#64748b'/><rect x='172' y='110' width='18' height='60' fill='#64748b'/><rect x='197' y='122' width='18' height='48' fill='#64748b'/><rect x='222' y='140' width='18' height='30' fill='#64748b'/><rect x='247' y='152' width='18' height='18' fill='#94a3b8'/><rect x='272' y='160' width='18' height='10' fill='#94a3b8'/><rect x='297' y='163' width='18' height='7' fill='#94a3b8'/><rect x='0' y='170' width='340' height='4' fill='#334155'/><path d='M30 186 L95 186 M85 181 L95 186 L85 191' fill='none' stroke='#2563eb' stroke-width='2'/><path d='M310 186 L245 186 M255 181 L245 186 L255 191' fill='none' stroke='#2563eb' stroke-width='2'/><text x='30' y='204' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' font-size='11'>zona rural</text><text x='170' y='204' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='middle' font-size='11'>centro</text><text x='310' y='204' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='end' font-size='11'>zona rural</text><text x='170' y='20' font-family='system-ui,Segoe UI,sans-serif' font-size='12' fill='#1e3a5f' text-anchor='middle' font-size='11' fill='#475569'>temperatura do ar perto do solo (valores ilustrativos)</text></svg>",
+            "legenda": "Temperatura perto do solo, da zona rural ao centro (esquema)"
+          },
+          "alternativas": [
+            "O ar aquecido do centro sobe, e o ar da borda converge para o centro, trazendo poluentes.",
+            "O ar frio do centro desce e empurra a poluição do centro em direção à zona rural.",
+            "Forma-se uma camada de ar quente no alto, que impede o ar de subir sobre a cidade.",
+            "O vento passa a soprar do centro para fora, o que limpa o ar das áreas centrais.",
+            "O calor do centro afasta as nuvens, e as chuvas passam a cair só na zona rural."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Ar mais quente fica mais leve. Se o ar do centro sobe, de onde vem o ar que ocupa o lugar dele?",
+          "explicacao": "O ar do centro, mais quente, sobe; o ar da periferia e do campo corre para o centro para ocupar o lugar e traz junto poluentes de outras áreas. A camada quente no alto, que impede o ar de subir, é a inversão térmica, outro fenômeno."
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q6",
+          "enunciado": "Numa manhã de julho, uma metrópole tem ao mesmo tempo ilha de calor e inversão térmica. Por que essa combinação piora a qualidade do ar no centro?",
+          "figura": null,
+          "alternativas": [
+            "A ilha de calor faz o ar da periferia convergir para o centro, e a inversão impede a subida dos poluentes.",
+            "A ilha de calor resfria o centro de manhã, o que reforça a camada de ar frio presa junto ao solo.",
+            "A inversão leva o ar quente do centro para o campo, e a ilha de calor traz esse ar de volta ao centro.",
+            "As duas aumentam o efeito estufa sobre o centro, que retém os gases poluentes perto do solo.",
+            "A ilha de calor aumenta as chuvas de inverno, e a chuva com poluentes forma a camada da inversão."
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Pense em cada fenômeno separado: um traz poluentes para o centro; o outro decide se eles conseguem subir.",
+          "explicacao": "São dois mecanismos somados. A ilha de calor faz o ar da borda convergir para o centro, carregando poluentes. A inversão térmica põe uma camada quente no alto, e o ar de baixo não sobe. Resultado: a poluição chega e não sai.",
+          "passos": [
+            "O que a ilha de calor faz com o ar da periferia?",
+            "O que a inversão faz com o ar junto ao solo?",
+            "Somando os dois, a poluição consegue chegar ao centro? E consegue sair?"
+          ]
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q7",
+          "enunciado": "Medições num dia de inverno sobre uma cidade:<br><b>6h</b>: 12 °C no solo, 15 °C a 300 m, 10 °C a 800 m.<br><b>14h</b>: 22 °C no solo, 19 °C a 300 m, 15 °C a 800 m.<br>O que os dados indicam?",
+          "figura": null,
+          "alternativas": [
+            "Inversão térmica de manhã, desfeita à tarde, quando o solo aquecido faz o ar de baixo subir.",
+            "Inversão térmica à tarde, porque às 14h o ar junto ao solo está mais quente que às 6h.",
+            "Ilha de calor nos dois horários, porque o solo da cidade está mais quente que o ar do alto.",
+            "Circulação normal nos dois horários, porque a 800 m o ar é sempre o mais frio da medição.",
+            "Inversão térmica nos dois horários, porque a temperatura muda de uma altitude para outra."
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Em cada horário, leia de baixo para cima: a temperatura cai sempre, ou sobe em algum trecho?",
+          "explicacao": "Às 6h, a temperatura sobe do solo (12 °C) para 300 m (15 °C): há ar quente acima de ar frio, ou seja, inversão. Às 14h, cai sempre com a altitude (22, 19, 15 °C): circulação normal, porque o Sol aqueceu o solo e o ar de baixo voltou a subir. Ilha de calor exigiria comparar o centro com o campo.",
+          "passos": [
+            "Às 6h, de 0 a 300 m, a temperatura sobe ou desce?",
+            "E às 14h?",
+            "Em qual horário existe ar mais quente acima de ar mais frio?"
+          ]
+        },
+        {
+          "questao_id": "GEO.URB.AMB.A1",
+          "tipo": "aberta",
+          "enunciado": "Leia:<br><i>\"Numa manhã de julho, a qualidade do ar em uma metrópole ficou péssima, embora o trânsito e as fábricas estivessem como em qualquer outro dia. Não ventava, e o céu tinha uma faixa cinzenta logo acima dos prédios. À tarde, com o sol forte, o ar melhorou.\"</i><br><b>Primeiro, faça no papel um desenho do perfil vertical do ar naquela manhã, com as camadas e a poluição.</b> Depois, escreva aqui: <b>identifique o fenômeno, explique como ele prende a poluição e por que o ar melhorou à tarde.</b>",
+          "figura": null,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Use duas pistas do texto: o que não mudou na cidade e o que mudou com o sol.",
+          "passos": [
+            "Conceito: qual fenômeno é esse?",
+            "Evidência: que pistas do texto mostram que a causa não foi mais poluição emitida?",
+            "Mecanismo: como estão as camadas de ar, e por que o ar de baixo não sobe?",
+            "Consequência e desfecho: o que o sol da tarde mudou?"
+          ],
+          "checklist": [
+            "Nomeei a inversão térmica, sem confundir com ilha de calor.",
+            "Descrevi as camadas na ordem certa: ar frio junto ao solo e ar quente acima.",
+            "Expliquei o mecanismo: o ar frio, mais denso, não sobe, e a poluição fica retida.",
+            "Usei elementos do texto (trânsito igual, sem vento, faixa cinzenta, melhora com o sol).",
+            "Expliquei a melhora à tarde: o sol aquece o solo, o ar de baixo volta a subir e a inversão se desfaz.",
+            "O desenho mostra a camada quente no meio, e não um ar quente subindo do asfalto."
+          ],
+          "modelo": "O texto descreve uma <b>inversão térmica</b>. A emissão de poluentes foi a de sempre, então o problema foi a dispersão. Naquela manhã fria e <b>sem vento</b>, uma camada de ar quente ficou acima de uma camada de ar frio junto ao solo. Como o ar frio é mais denso, ele não sobe, e os poluentes ficaram presos perto do chão: é a <b>faixa cinzenta</b> acima dos prédios. À tarde, o <b>sol</b> aqueceu o solo e o ar de baixo; esse ar voltou a subir, a inversão se desfez e a poluição se dispersou.",
+          "comentario": "Repare que o texto avisa que a cidade emitiu o mesmo de sempre: a pista é que a poluição não conseguiu subir. Dizer que \"o asfalto esquenta o ar\" descreve a ilha de calor e não responde à questão. No desenho, a camada quente fica no meio, entre o ar frio de baixo e o ar mais frio do alto."
+        }
+      ]
+    },
+    {
+      "missao_id": "rede",
+      "capitulo_id": "cap-cidades",
+      "icone": "🌐",
+      "titulo": "Uma cidade ou muitas?",
+      "subtitulo": "Conurbação, região metropolitana, megacidade, cidade global, megalópole e rede urbana",
+      "eixo": "Geografia Urbana",
+      "tema_id": "GEO.URB.REDE",
+      "subtema": "Conurbação, região metropolitana, movimento pendular, megacidade, cidade global, megalópole, rede e hierarquia",
+      "habilidade_bncc": null,
+      "ferramenta": "investigar",
+      "sorteio": {
+        "dificuldades": [
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      "regra": "Pergunte qual é o critério.<br><b>Conurbação:</b> forma. Manchas urbanas vizinhas se encontram.<br><b>Região metropolitana:</b> lei. Municípios geridos juntos.<br><b>Pendular:</b> ida e volta diária a outra cidade.<br><b>Megacidade:</b> quantidade. Mais de 10 milhões.<br><b>Cidade global:</b> função. Comando mundial.<br><b>Megalópole:</b> eixo entre regiões metropolitanas.<br><b>Rede:</b> cidades articuladas. <b>Hierarquia:</b> quem influencia mais.",
+      "aula": {
+        "corpo": "<p>Todos esses nomes falam de cidades grandes, por isso se confundem. O que separa um do outro é o <b>critério</b> usado.</p><div class=\"lesson-box\"><strong>Quando as cidades se juntam</strong><b>Conurbação:</b> as manchas urbanas de duas ou mais cidades crescem até se encontrar (fato físico). <b>Região metropolitana:</b> criada por lei (no Brasil, estadual) para gerir em conjunto transporte, água e lixo. <b>Movimento pendular:</b> ida e volta diária entre a casa numa cidade e o trabalho ou o estudo em outra.</div><div class=\"lesson-box\"><strong>Tamanho, função e eixo</strong><b>Megacidade:</b> mais de 10 milhões de habitantes (critério de quantidade). <b>Cidade global:</b> comanda e conecta a economia mundial, com sedes de empresas, bancos e serviços (critério de função). <b>Megalópole:</b> regiões metropolitanas ligadas por um eixo de intenso fluxo de pessoas e mercadorias, como a Boswash, nos Estados Unidos.</div><div class=\"lesson-box\"><strong>Como as cidades se organizam</strong><b>Rede urbana:</b> o conjunto de cidades articuladas por estradas, comércio, serviços e informação. <b>Hierarquia urbana:</b> a ordem dessas cidades pela capacidade de influência, da vila à metrópole. Já a origem separa a cidade <b>espontânea</b>, que nasce sem plano prévio, da <b>planejada</b>, que nasce de um projeto.</div><h3>Hora de decidir · Qual é o critério?</h3>",
+        "fechamento": "<div class=\"lesson-box\"><strong>A pergunta que decide:</strong> o que a situação está medindo? Manchas que se tocam: conurbação. Lei que reúne municípios: região metropolitana. Ida e volta todo dia: movimento pendular. Contagem de habitantes: megacidade. Poder de comando no mundo: cidade global. Regiões metropolitanas ligadas por um eixo: megalópole.</div>"
+      },
+      "dados": {
+        "instrucao": "Leia a situação, escolha o conceito e confirme. Depois, confira qual critério decidia.",
+        "exemplos": [
+          {
+            "contexto": "Num mapa de 1960, duas cidades vizinhas aparecem separadas por plantações. No mapa de 2020, <b>não há mais intervalo</b>: as ruas de uma continuam nas ruas da outra.",
+            "pergunta": "Qual conceito o mapa de 2020 mostra?",
+            "alternativas": [
+              "Região metropolitana",
+              "Conurbação",
+              "Megalópole"
+            ],
+            "correta": 1,
+            "explicacao": "O mapa mostra uma mudança física: as manchas urbanas cresceram até se encontrar. Isso é conurbação. A região metropolitana seria uma decisão tomada por lei, que um mapa de manchas não mostra."
+          },
+          {
+            "contexto": "Num ranking, a cidade X tem <b>22 milhões de habitantes</b>, mas poucas sedes de empresas internacionais. A cidade Y tem 2 milhões e abriga bancos que operam em quarenta países.",
+            "pergunta": "Qual classificação cabe à cidade X?",
+            "alternativas": [
+              "Cidade global",
+              "Megalópole",
+              "Megacidade"
+            ],
+            "correta": 2,
+            "explicacao": "X passa de 10 milhões de habitantes: megacidade, pelo critério de quantidade. Y, com bancos que atuam no mundo todo, se aproxima de uma cidade global, pelo critério de função. Tamanho não garante comando mundial."
+          },
+          {
+            "contexto": "Entre duas regiões metropolitanas a 400 km uma da outra, uma rodovia e uma ferrovia levam <b>todos os dias milhares de caminhões e passageiros</b>. Cidades industriais se espalham pelo caminho, com trechos de campo entre elas.",
+            "pergunta": "Que conceito descreve esse conjunto?",
+            "alternativas": [
+              "Megalópole",
+              "Conurbação",
+              "Megacidade"
+            ],
+            "correta": 0,
+            "explicacao": "Regiões metropolitanas ligadas por um eixo de fluxo intenso de pessoas e mercadorias: megalópole. Não é conurbação, que é o encontro físico de cidades; aqui ainda há trechos de campo. Não é megacidade, que é uma só aglomeração."
+          }
+        ]
+      },
+      "questoes": [
+        {
+          "questao_id": "GEO.URB.REDE.Q1",
+          "enunciado": "Um entregador percorre uma avenida que atravessa três municípios sem sair da área construída: casas, lojas e calçadas continuam sem intervalo, e só as placas indicam a troca de cidade. O que a cena mostra?",
+          "figura": null,
+          "alternativas": [
+            "conurbação",
+            "região metropolitana",
+            "megalópole",
+            "movimento pendular",
+            "hierarquia urbana"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "A cena fala de algo que se vê na paisagem, e não de uma lei nem de pessoas indo e vindo.",
+          "explicacao": "A área construída de um município continua na do outro: é o encontro físico das manchas urbanas, a conurbação. A região metropolitana é criada por lei e não se vê da avenida; o movimento pendular seria o deslocamento diário das pessoas."
+        },
+        {
+          "questao_id": "GEO.URB.REDE.Q2",
+          "enunciado": "Uma aglomeração urbana do sul da Ásia passou de 7 para 15 milhões de habitantes em trinta anos. Só por esse dado, ela passou a ser classificada como:",
+          "figura": null,
+          "alternativas": [
+            "megacidade",
+            "cidade global",
+            "megalópole",
+            "região metropolitana",
+            "metrópole regional"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "O único dado do enunciado é o número de habitantes. Que conceito usa esse critério?",
+          "explicacao": "Mais de 10 milhões de habitantes é o critério quantitativo da megacidade. Cidade global depende da função no comando da economia mundial, que o dado não informa; megalópole reúne várias regiões metropolitanas ligadas por um eixo."
+        },
+        {
+          "questao_id": "GEO.URB.REDE.Q3",
+          "enunciado": "Bruna mora em Guarulhos e cursa enfermagem numa faculdade de São Paulo. Em todo dia de aula, ela vai de manhã e volta para casa no fim da tarde. Esse deslocamento é um exemplo de:",
+          "figura": null,
+          "alternativas": [
+            "movimento pendular",
+            "êxodo rural",
+            "migração de retorno",
+            "migração sazonal",
+            "migração inter-regional"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Bruna muda de cidade para morar, ou só vai e volta?",
+          "explicacao": "Ida e volta diária entre a cidade onde mora e a cidade onde estuda: movimento pendular. Nas migrações, a pessoa muda o lugar de moradia; Bruna continua morando em Guarulhos."
+        },
+        {
+          "questao_id": "GEO.URB.REDE.Q4",
+          "enunciado": "Uma cidade europeia de cerca de 1,5 milhão de habitantes abriga a bolsa de valores do país, sedes de bancos e seguradoras que atuam em vários continentes e um aeroporto com voos para o mundo todo. Como ela se classifica?",
+          "figura": null,
+          "alternativas": [
+            "Cidade global, mas não megacidade",
+            "Megacidade e cidade global",
+            "Megacidade, mas não cidade global",
+            "Megalópole, pela ligação com o exterior",
+            "Região metropolitana, pela economia"
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Faça duas perguntas separadas: ela passa de 10 milhões de habitantes? Ela comanda negócios no mundo?",
+          "explicacao": "Bolsa, sedes financeiras com atuação mundial e grande conexão aérea indicam função de comando: cidade global. Com 1,5 milhão de habitantes, não chega a megacidade. O erro mais comum é achar que só uma cidade enorme pode ser global; os critérios são diferentes.",
+          "passos": [
+            "Compare a população com o limite de megacidade.",
+            "Liste o que a cidade abriga e diga que função isso indica.",
+            "Junte as duas respostas."
+          ]
+        },
+        {
+          "questao_id": "GEO.URB.REDE.Q5",
+          "enunciado": "Os prefeitos de doze municípios vizinhos, cujas áreas urbanas já se emendam, reclamam que cada um faz sua própria linha de ônibus e seu próprio aterro. Uma lei estadual passa a reunir os doze para decidirem essas obras juntos. O que a lei criou, e a que ela responde?",
+          "figura": null,
+          "alternativas": [
+            "Uma região metropolitana, em resposta à conurbação dos municípios.",
+            "Uma conurbação, em resposta ao crescimento das áreas urbanas.",
+            "Uma megalópole, em resposta ao fluxo de pessoas entre as cidades.",
+            "Uma rede urbana, em resposta à influência da maior das cidades.",
+            "Uma cidade planejada, em resposta à falta de ônibus e aterros."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Uma parte da situação aconteceu com o crescimento das cidades; a outra foi decidida. Qual é qual?",
+          "explicacao": "Áreas urbanas que se emendam são a conurbação, um fenômeno físico que acontece pelo crescimento. A lei que reúne os municípios para gerir juntos cria a região metropolitana. A confusão mais comum é trocar as duas: conurbação não se cria por lei."
+        },
+        {
+          "questao_id": "GEO.URB.REDE.Q6",
+          "enunciado": "O eixo entre as regiões metropolitanas do Rio de Janeiro e de São Paulo, ao longo da Via Dutra, é chamado de megalópole em formação, e não de conurbação. Por quê?",
+          "figura": null,
+          "alternativas": [
+            "Liga regiões metropolitanas por um eixo de fluxos, mesmo com trechos sem área urbana.",
+            "As manchas urbanas do Rio e de São Paulo já se encontram em toda a extensão da rodovia.",
+            "As duas regiões metropolitanas, somadas, passam de 10 milhões de habitantes.",
+            "Uma lei federal juntou as duas regiões metropolitanas numa única administração.",
+            "O crescimento das cidades ao longo da rodovia seguiu um plano feito pelos dois estados."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Compare o que cada conceito exige: cidades que se tocam fisicamente, ou regiões ligadas por fluxos?",
+          "explicacao": "Megalópole é a ligação de regiões metropolitanas por um eixo com intenso fluxo de pessoas e mercadorias; não exige mancha urbana contínua, e o eixo Rio–São Paulo ainda tem trechos rurais. Conurbação é o encontro físico de cidades, em outra escala. Passar de 10 milhões define megacidade, não megalópole."
+        },
+        {
+          "questao_id": "GEO.URB.REDE.Q7",
+          "enunciado": "Uma capital foi construída a partir de um projeto, com avenidas e bairros desenhados antes da chegada dos moradores. Décadas depois, surgiram ao redor bairros e cidades que o projeto não previa. Como classificar essa cidade?",
+          "figura": null,
+          "alternativas": [
+            "Planejada, pela origem, ainda que tenha crescido além do previsto.",
+            "Espontânea, porque hoje cresce em bairros que não estavam no plano.",
+            "Planejada, porque cidades desse tipo não enfrentam problemas urbanos.",
+            "Espontânea, porque a ocupação real não seguiu o desenho original.",
+            "Conurbada, porque o critério é o encontro com as cidades ao redor."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Separe o nascimento da cidade do que veio depois. Em qual desses momentos está a classificação?",
+          "explicacao": "O critério é a origem: a cidade nasceu de um projeto, então é planejada. Crescer além do previsto é um problema típico das cidades planejadas, como mostram as cidades-satélite ao redor do Plano Piloto de Brasília. Ser planejada não impede problemas urbanos."
+        },
+        {
+          "questao_id": "GEO.URB.REDE.Q8",
+          "enunciado": "Em 1950, só duas aglomerações do mundo passavam de 10 milhões de habitantes: Nova York e Tóquio. Em 2018, eram 33, a maioria na Ásia, e algumas na África e na América Latina. O que mudou, e o que ajuda a explicar a mudança?",
+          "figura": null,
+          "alternativas": [
+            "A maioria passou a ficar em países periféricos, com industrialização e êxodo rural após 1950.",
+            "As grandes cidades dos países ricos migraram para a Ásia, levando junto sua população.",
+            "Nova York e Tóquio perderam população e deixaram de ser megacidades depois de 1950.",
+            "A maioria passou a ficar na Europa, onde a indústria começou antes da Ásia e da África.",
+            "O crescimento urbano dos países ricos acelerou, e eles concentram as novas megacidades."
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "São duas partes: onde estão as megacidades agora, e o que fez a população urbana crescer tanto nesses lugares.",
+          "explicacao": "Pelos dados da ONU (World Urbanization Prospects, 2018), as megacidades passaram de 2 para 33, e a distribuição passou a se concentrar em países periféricos e emergentes, onde a industrialização a partir de 1950 e a modernização do campo provocaram forte êxodo rural. As cidades não migram: Nova York e Tóquio continuam megacidades; outras é que cresceram.",
+          "passos": [
+            "Onde estavam as megacidades em 1950, e onde está a maioria em 2018?",
+            "O que faz a população de uma cidade crescer muito em poucas décadas?",
+            "Qual alternativa junta a mudança de lugar e a causa?"
+          ]
+        },
+        {
+          "questao_id": "GEO.URB.REDE.Q9",
+          "enunciado": "Antes, quem morava numa pequena vila comprava na cidade mais próxima, que se abastecia na capital regional. Hoje, um agricultor dessa vila vende a safra direto a uma empresa da metrópole nacional e recebe orientação técnica por videochamada. O que essa mudança mostra sobre a rede urbana?",
+          "figura": null,
+          "alternativas": [
+            "Cidades pequenas passaram a se ligar direto à metrópole, sem passar pelos níveis intermediários.",
+            "A hierarquia urbana deixou de existir, porque todas as cidades passaram a ter a mesma influência.",
+            "A vila foi incorporada à metrópole nacional por conurbação e passou a ser um bairro dela.",
+            "A cidade mais próxima passou a ter mais influência que a metrópole nacional sobre a vila.",
+            "A rede urbana encolheu, porque a vila deixou de se relacionar com as outras cidades."
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Compare por quantas cidades a vila precisava passar antes e com quem ela se relaciona agora.",
+          "explicacao": "No esquema clássico, cada nível se ligava só ao vizinho de cima ou de baixo: vila, cidade local, centro regional, metrópole. No esquema atual, com transportes e telecomunicações, a vila pode se ligar diretamente à metrópole nacional. A hierarquia continua: a metrópole segue com muito mais influência que a vila.",
+          "passos": [
+            "Por quais cidades a vila passava antes para chegar à metrópole?",
+            "E agora, com quem ela se relaciona diretamente?",
+            "A diferença de influência entre as cidades acabou, ou mudou o caminho das ligações?"
+          ]
+        },
+        {
+          "questao_id": "GEO.URB.REDE.A1",
+          "tipo": "aberta",
+          "enunciado": "Leia:<br><i>\"Às 6 h, os trens que saem de Pedra Alta para a capital partem lotados, enquanto os do sentido contrário rodam quase vazios. Às 18 h, a cena se inverte. Pedra Alta e a capital fazem parte da mesma região metropolitana, e quem anda pela avenida que liga as duas não percebe onde termina uma cidade e começa a outra. Metade dos trabalhadores de Pedra Alta tem emprego na capital.\"</i><br><b>Identifique o deslocamento descrito e explique-o usando dois elementos do texto, relacionando-o com a conurbação ou com a região metropolitana.</b>",
+          "figura": null,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Comece pelo nome do deslocamento. Depois, use os horários dos trens e a avenida entre as cidades.",
+          "passos": [
+            "Conceito: que deslocamento é esse?",
+            "Evidência: copie dois elementos do texto que comprovam.",
+            "Relação: o que a avenida sem divisa mostra, e como isso se liga ao deslocamento?",
+            "Consequência: que necessidade isso cria para as duas cidades?"
+          ],
+          "checklist": [
+            "Nomeei o deslocamento: movimento pendular (e não migração).",
+            "Usei dois elementos do texto como evidência (trens lotados às 6 h rumo à capital, cena invertida às 18 h, metade dos trabalhadores empregada na capital).",
+            "Relacionei o deslocamento com a conurbação (avenida sem divisa entre as cidades) ou com a região metropolitana (transporte e serviços geridos em conjunto).",
+            "Liguei causa, processo e consequência com conectivos (porque, por isso, como consequência)."
+          ],
+          "modelo": "O texto descreve o <b>movimento pendular</b>: a ida e volta diária entre a cidade onde se mora e a cidade onde se trabalha. Às <b>6 h os trens partem lotados para a capital</b> e <b>às 18 h a cena se inverte</b>, porque <b>metade dos trabalhadores de Pedra Alta tem emprego na capital</b>. Esse vaivém é facilitado pela conurbação: as áreas urbanas das duas cidades se encontraram, e a avenida não mostra divisa. Como consequência, o mesmo transporte atende às duas cidades, e por isso elas fazem parte de uma região metropolitana, criada para planejar esses serviços em conjunto.",
+          "comentario": "Repare na estrutura: conceito, evidência do texto, relação com a conurbação e consequência. Chamar o deslocamento de migração é o erro mais provável: quem faz o movimento pendular não muda de casa. Responder só \"as cidades cresceram\" fica no tema, mas não nomeia o deslocamento nem a relação: no máximo 25%, e pode zerar. O movimento pendular é sinal de integração; o problema que ele traz é o uso intenso da infraestrutura compartilhada."
+        }
+      ]
+    },
+    {
+      "missao_id": "lixo",
+      "capitulo_id": "cap-cidades",
+      "icone": "🗑️",
+      "titulo": "Para onde vai o lixo?",
+      "subtitulo": "Lixão, aterro controlado e aterro sanitário pelo caminho do chorume",
+      "eixo": "Geografia Urbana",
+      "tema_id": "GEO.URB.AMB",
+      "subtema": "Lixão, aterro controlado e aterro sanitário",
+      "habilidade_bncc": null,
+      "ferramenta": "investigar",
+      "sorteio": {
+        "dificuldades": [
+          1,
+          2,
+          3
+        ]
+      },
+      "regra": "<b>Lixão:</b> olhe a superfície. Lixo exposto, sem cobertura e sem proteção do solo.<br><b>Aterro controlado:</b> lixo coberto, mas a água embaixo ainda recebe chorume.<br><b>Aterro sanitário:</b> olhe embaixo e em volta. Base impermeável, chorume e gases tratados, água vigiada.",
+      "aula": {
+        "corpo": "<p>Cobrir o lixo tira da vista o cheiro, os bichos e a fumaça. Mas a pergunta que decide é outra: para onde vai o <b>chorume</b>, o líquido escuro que sai do lixo em decomposição?</p><div class=\"lesson-box\"><strong>Lixão</strong>O lixo é despejado direto no chão, a céu aberto. Sem cobertura e sem proteção do solo, o chorume infiltra até o lençol freático. Há queimadas, urubus e ratos, e catadores trabalhando sobre o lixo.</div><div class=\"lesson-box\"><strong>Aterro controlado</strong>O lixo é compactado e coberto com terra, o que reduz cheiro, bichos e fogo. A água embaixo, porém, não fica protegida: análises do lençol freático ainda encontram chorume.</div><div class=\"lesson-box\"><strong>Aterro sanitário</strong>É uma obra de engenharia. O terreno recebe uma camada impermeável antes do lixo; o chorume é drenado e tratado; os gases são drenados (às vezes geram energia); o lixo é coberto em camadas; a água subterrânea é monitorada. Fica longe de casas e rios.</div><h3>Hora de decidir · Qual é o destino do lixo?</h3>",
+        "fechamento": "<div class=\"lesson-box\"><strong>A pergunta que decide:</strong> onde o chorume termina? Lixo exposto, com chorume no solo: lixão. Lixo coberto, mas chorume chegando ao lençol freático: aterro controlado. Chorume recolhido e tratado, sobre base impermeável: aterro sanitário. Ver terra por cima não basta para chamar um depósito de sanitário.</div>"
+      },
+      "dados": {
+        "instrucao": "Leia a situação, escolha o destino do lixo e confirme. Depois, confira qual pista decidia.",
+        "exemplos": [
+          {
+            "contexto": "Um relatório de fiscalização registra: o lixo da cidade é compactado por tratores e recebe <b>terra por cima</b> toda semana; não há fumaça nem urubus. As amostras do lençol freático sob a área, porém, contêm chorume.",
+            "pergunta": "Qual destino do lixo o relatório descreve?",
+            "alternativas": [
+              "Lixão",
+              "Aterro controlado",
+              "Aterro sanitário"
+            ],
+            "correta": 1,
+            "explicacao": "Lixo coberto com terra, mas chorume chegando ao lençol freático: aterro controlado. Não é lixão porque o lixo não fica exposto. Não é aterro sanitário porque a água subterrânea não está protegida."
+          },
+          {
+            "contexto": "Num terreno baldio na saída da cidade, o lixo forma montes <b>descobertos</b>. Adultos e crianças reviram os sacos atrás de latas para vender, e à noite as pilhas pegam fogo.",
+            "pergunta": "Qual destino do lixo é esse?",
+            "alternativas": [
+              "Lixão",
+              "Aterro sanitário",
+              "Aterro controlado"
+            ],
+            "correta": 0,
+            "explicacao": "Lixo exposto, queimadas e catadores sobre os montes: lixão. Nada cobre o lixo nem protege o solo, então o chorume infiltra sem barreira."
+          },
+          {
+            "contexto": "Numa área cercada, a 10 km da cidade, o lixo é depositado sobre uma <b>manta plástica</b> e coberto em camadas. Tubos verticais recolhem o gás do lixo, que alimenta um gerador de eletricidade.",
+            "pergunta": "Qual destino do lixo é esse?",
+            "alternativas": [
+              "Aterro controlado",
+              "Lixão",
+              "Aterro sanitário"
+            ],
+            "correta": 2,
+            "explicacao": "Base impermeável, cobertura em camadas e gás drenado para gerar energia: aterro sanitário. A manta e o controle do gás mostram proteção planejada, e não apenas lixo coberto."
+          }
+        ]
+      },
+      "questoes": [
+        {
+          "questao_id": "GEO.URB.AMB.Q8",
+          "enunciado": "Ao lado de uma rodovia, caminhões da prefeitura despejam o lixo direto no chão. Urubus sobrevoam a área, há fumaça de pequenos focos de fogo e famílias separam papelão para vender. Esse destino do lixo é chamado de:",
+          "figura": null,
+          "alternativas": [
+            "lixão",
+            "aterro sanitário",
+            "aterro controlado",
+            "usina de compostagem",
+            "cooperativa de reciclagem"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Repare se alguma coisa cobre o lixo ou protege o chão embaixo dele.",
+          "explicacao": "Lixo despejado no chão, sem cobertura, com fogo, animais e catadores: lixão. No aterro controlado o lixo seria coberto com terra; no sanitário, além disso, haveria base impermeável e área cercada."
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q9",
+          "enunciado": "Numa visita a um aterro, o engenheiro aponta um líquido escuro e de cheiro forte que escorre das camadas de lixo em decomposição. Esse líquido se chama:",
+          "figura": null,
+          "alternativas": [
+            "chorume",
+            "metano",
+            "esgoto doméstico",
+            "lençol freático",
+            "água da chuva"
+          ],
+          "correta": 0,
+          "dificuldade": 1,
+          "tipo_raciocinio": "conceitual",
+          "dica": "O líquido nasce do próprio lixo, enquanto ele se decompõe.",
+          "explicacao": "Chorume é o líquido que resulta da decomposição do lixo. O metano também vem da decomposição, mas é um gás. O lençol freático é a água subterrânea que o chorume pode contaminar, e não o próprio líquido."
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q10",
+          "enunciado": "Ficha de um depósito de lixo:<br>• cobertura: terra, toda semana;<br>• base sob o lixo antigo: nenhuma;<br>• chorume: parte é bombeada de volta para cima do lixo;<br>• poço de monitoramento: água contaminada.<br>Pela ficha, o depósito é:",
+          "figura": null,
+          "alternativas": [
+            "um aterro controlado",
+            "um aterro sanitário",
+            "um lixão",
+            "uma usina de compostagem",
+            "uma central de triagem"
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Separe o que acontece em cima do lixo do que acontece embaixo dele.",
+          "explicacao": "Em cima, o lixo é coberto, então não é lixão. Embaixo, falta base e a água está contaminada, então não é aterro sanitário: é um aterro controlado. Mexer no chorume ou ter um poço não basta; no sanitário, o chorume é drenado e tratado, e a água fica protegida.",
+          "passos": [
+            "Leia a linha da cobertura: o lixo fica exposto?",
+            "Leia as linhas da base e do poço: a água está protegida?",
+            "Qual destino junta essas duas respostas?"
+          ]
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q11",
+          "enunciado": "Ao redor de um aterro sanitário, técnicos colhem todo mês amostras de água em poços perfurados no terreno. Qual é a função principal dessa coleta?",
+          "figura": null,
+          "alternativas": [
+            "Verificar se o chorume escapou da base e alcançou a água subterrânea.",
+            "Medir quanta água o aterro pode fornecer às casas do bairro vizinho.",
+            "Recolher o gás metano que se acumula no fundo dos poços perfurados.",
+            "Conferir se a chuva ficou ácida por causa da queima do lixo no local.",
+            "Regar a grama plantada sobre as camadas de lixo já encerradas."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Pense no que o aterro precisa mostrar que não está acontecendo embaixo dele.",
+          "explicacao": "Os poços servem para monitorar as águas subterrâneas: se o chorume vazar pela base, a análise acusa. O metano é drenado por tubos próprios, e não recolhido em poço de água; e no aterro sanitário o lixo não é queimado a céu aberto."
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q12",
+          "enunciado": "Numa audiência pública, um vereador afirma: <i>\"Nosso depósito cobre o lixo com terra todo dia; portanto, já é um aterro sanitário.\"</i> Qual correção é mais precisa?",
+          "figura": null,
+          "alternativas": [
+            "Cobrir esconde o lixo, mas o sanitário precisa impedir que o chorume chegue ao solo e à água.",
+            "Está correto: a cobertura diária com terra é o que define um aterro sanitário.",
+            "Falta apenas plantar grama sobre a terra para o depósito virar um aterro sanitário.",
+            "Falta queimar o lixo antes de cobri-lo, para que não sobre nada capaz de poluir a água.",
+            "Aterro sanitário é o depósito que separa o material reciclável antes de enterrar o resto."
+          ],
+          "correta": 0,
+          "dificuldade": 2,
+          "tipo_raciocinio": "conceitual",
+          "dica": "Compare o que o vereador cita com o que existe embaixo do lixo num aterro sanitário.",
+          "explicacao": "A cobertura com terra também existe no aterro controlado. O que define o sanitário é proteger o solo e a água: base impermeável, chorume drenado e tratado, monitoramento. Plantar grama ou queimar o lixo não protege o lençol freático, e a queima ainda polui o ar."
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q13",
+          "enunciado": "Um antigo lixão foi coberto com terra e grama e fechado há dez anos. Hoje, os poços de um sítio vizinho, num ponto mais baixo do terreno, têm água escura e de cheiro forte. Qual é a explicação mais provável?",
+          "figura": null,
+          "alternativas": [
+            "O chorume do lixo enterrado continua descendo pelo solo, e a terra por cima não o impede.",
+            "A grama plantada sobre a área libera adubo, que escorre e escurece a água dos poços.",
+            "O gás metano do lixo se condensa no subsolo e vira o líquido escuro que chega aos poços.",
+            "A chuva arrasta terra solta da cobertura, e a água dos poços fica turva e malcheirosa.",
+            "O crescimento urbano trouxe o esgoto de bairros novos, que contamina os poços da região."
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "Pense em duas coisas: o lixo enterrado ainda se decompõe? E onde a terra foi colocada em relação a ele?",
+          "explicacao": "O lixo enterrado continua a se decompor e a gerar chorume por anos. A terra cobre o lixo por cima, mas não forma barreira embaixo; sem base impermeável, o chorume desce até o lençol freático e chega aos poços mais baixos. O metano é gás e escapa para cima: ele não vira o líquido dos poços.",
+          "passos": [
+            "O lixo enterrado continua a se decompor? O que essa decomposição produz?",
+            "Em que parte do depósito a terra foi colocada?",
+            "Por onde esse líquido pode chegar a um poço mais baixo?"
+          ]
+        },
+        {
+          "questao_id": "GEO.URB.AMB.Q14",
+          "enunciado": "Uma prefeitura vai construir um aterro sanitário e tem dois terrenos. O terreno A fica a 300 m de um rio e encostado num bairro; o terreno B fica a 8 km de casas e de rios. Que escolha, somada a que obra, atende ao que um aterro sanitário exige?",
+          "figura": null,
+          "alternativas": [
+            "Terreno B, com manta sob o lixo e o chorume levado a tratamento.",
+            "Terreno A, porque o rio próximo dilui o chorume que escorrer.",
+            "Terreno B, com terra por cima do lixo todo dia, sem obra na base.",
+            "Terreno A, com um muro alto que esconda o lixo da vista do bairro.",
+            "Terreno B, com o lixo queimado na chegada para ocupar menos espaço."
+          ],
+          "correta": 0,
+          "dificuldade": 3,
+          "tipo_raciocinio": "multi-etapa",
+          "dica": "São duas decisões: primeiro o lugar, depois o que precisa existir embaixo do lixo.",
+          "explicacao": "O aterro sanitário fica longe de casas e rios, o que descarta o terreno A; o muro isola a vista, mas não protege a água, e diluir chorume no rio é poluir o rio. No terreno B, só terra por cima repetiria o aterro controlado: a manta e o tratamento do chorume completam a proteção.",
+          "passos": [
+            "Qual terreno respeita a distância de casas e rios?",
+            "Entre as obras propostas para esse terreno, qual protege o solo e a água embaixo do lixo?",
+            "Junte as duas respostas numa só alternativa."
+          ]
+        },
+        {
+          "questao_id": "GEO.URB.AMB.A2",
+          "tipo": "aberta",
+          "enunciado": "Leia:<br><i>\"Em Vila Serena, o lixo é despejado num terreno aberto ao lado do córrego Taquaral. Os moradores reclamam da fumaça das queimadas, e a água do córrego ficou escura. Na cidade vizinha, Campo Alto, o lixo vai para uma área cercada a 7 km das casas: é depositado sobre uma manta impermeável e coberto em camadas, o chorume segue por canos até uma estação de tratamento, e técnicos analisam todo mês a água de poços ao redor.\"</i><br><b>Identifique o destino do lixo em cada cidade e explique uma vantagem ambiental do destino de Campo Alto, usando dois elementos do texto.</b>",
+          "figura": null,
+          "dificuldade": 2,
+          "tipo_raciocinio": "interpretacao",
+          "dica": "Classifique cada cidade primeiro. Depois escolha um problema de Vila Serena e mostre como Campo Alto o evita.",
+          "passos": [
+            "Conceitos: qual é o destino do lixo em cada cidade?",
+            "Evidência: copie dois elementos do texto que comprovam.",
+            "Vantagem: que dano ambiental de Vila Serena o destino de Campo Alto evita?",
+            "Mecanismo: como esse elemento do aterro produz a vantagem?"
+          ],
+          "checklist": [
+            "Nomeei os dois destinos: lixão em Vila Serena e aterro sanitário em Campo Alto.",
+            "Usei dois elementos do texto como evidência (terreno aberto ao lado do córrego, fumaça, água escura, manta impermeável, chorume levado ao tratamento, poços analisados).",
+            "Expliquei uma vantagem ambiental do aterro sanitário que o texto sustenta (córrego e água subterrânea protegidos, menos fumaça, vazamento detectado a tempo).",
+            "Liguei causa, processo e consequência com conectivos (porque, por isso, como consequência)."
+          ],
+          "modelo": "Em Vila Serena, o lixo vai para um <b>lixão</b>: fica num <b>terreno aberto ao lado do córrego</b>, sem cobertura nem proteção do solo. Por isso, o chorume escorre para o córrego, cuja <b>água ficou escura</b>, e as queimadas poluem o ar. Em Campo Alto, o destino é um <b>aterro sanitário</b>. Como o lixo fica <b>sobre uma manta impermeável</b> e o chorume é levado à estação de tratamento, esse líquido não alcança o solo nem os rios. Como consequência, os córregos e a água subterrânea ficam protegidos, e a análise dos poços permite perceber um vazamento a tempo.",
+          "comentario": "Repare na estrutura: classificar as duas cidades, citar a pista do texto e explicar como um elemento do aterro produz a vantagem. Dizer só que o aterro sanitário \"é melhor para o meio ambiente\" fica no tema, mas não explica a vantagem: no máximo 25%, e pode zerar. Chamar Campo Alto de aterro controlado é o erro mais provável: ali há manta e tratamento do chorume, e é isso que protege a água."
+        }
+      ]
+    }
+  ]
+}

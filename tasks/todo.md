@@ -1,5 +1,63 @@
 # Pendências
 
+## 2026-12-02 — Perfil Y10 + prova de Geografia (prova 04/12) — plano v3 (pós cross-review)
+Decisões de Marco (02/12): mesma planilha, mesmo motor, `prova.perfil` por prova (sem fork).
+Aluna: **Manuela** (Y10/1º EM). `prova.alunas` = `["Manuela", "Marco (teste)", "Fernanda (teste)"]`;
+Alicia só nos artefatos Y5. Dificuldade média-alta, raciocínio, níveis 1–3. Prova sexta 04/12/2026.
+Cross-review 02/12 (Codex + Grok, só leitura): todas as alegações verificáveis procederam; v3 corta escopo.
+
+Entrega 1 — hoje (qua) à noite: motor + capítulo Urbana — FEITA 02/12, falta publicar (push)
+  Capítulo "Cidades": moradia (referência, revisada por agente), ar (inversão × ilha de calor, 3 SVG próprios),
+  rede (conurbação/RM/pendular/megacidade/cidade global/megalópole/hierarquia), lixo. 36 questões (32 fechadas, 4 abertas).
+  Testes: 41 passam; 1 falha já existia antes ("sorteios reais… 46 questões", Y5). Navegador: Y10 completo + Y5 sem regressão.
+- [x] `prova.perfil` `"y5"` (ausente = y5) | `"y10"`: classe `perfil-y10` no `body`; CSS e guardas só
+      nesse ramo (sem confete, emojis, escudo, pausa sugerida; tipografia sóbria). Medalha/`S.done`
+      continuam gravados (destravam a missão seguinte, motor.html:1346); só a apresentação muda.
+      Cartão de fim de capítulo mantido.
+- [x] Letras por índice (A–E) nos 4 usos de `'ABCD'` (motor.html:1691,1712,1748,1776).
+- [x] Build: `dist` do balanceamento com tamanho das alternativas (hoje `[0,0,0,0]` → NaN com 5,
+      build.mjs:416); 5 alternativas exigidas só em `perfil === "y10"`; `validar-conteudo.py`
+      deixa de fixar 4 (linha 48).
+- [x] Tipo `aberta` mínimo e **local**: estímulo + comando → ela escreve → checklist dos requisitos
+      do comando (marcado ANTES de ver o modelo) → resposta-modelo comentada → escolhe a faixa da
+      escola (0/25/50/75/100) e reescreve o trecho fraco. **Não emite linha na planilha** (o dash
+      divide acerto sem apoio por todos os eventos, dashboard.html:186/276). Coluna 30 fica para v2.
+- [x] Catálogo: `GEO.URB.*` e `GEO.IND.*` com `habilidade_bncc: null` (build recusa tema fora do catálogo).
+- [x] Ferramenta da aula: `investigar` com pares contrastantes (2–3 opções; build.mjs:166).
+- [x] Missão de referência (Urbana) escrita por um agente e revisada por outro; depois o resto do capítulo.
+      Sessão de qua: ~4 objetivas + 1 aberta guiada (exemplo resolvido → completar).
+- [x] Título neutro (sem nome junto do tipo de prova); só estímulos inéditos; nada de foto/nota no JSON (vai ao Pages).
+- [x] Antes do push: build de uma prova Y5 + navegador Y5 (retomada por pessoa, fila offline/reenvio,
+      sorteio, 2ª tentativa, portão da ferramenta) e Y10 (passagem à 2ª missão, alternativa E correta/
+      eliminada/embaralhada, aberta).
+
+Entrega 2 — qui de manhã: capítulo Indústrias + mistura curta
+- [ ] Revoluções (características **e consequências**), 4 fases do capitalismo incl. global (com fonte
+      citada), taylorismo/fordismo/toyotismo/volvismo, cartel/truste/holding, 3ª RI e Brasil (capacitação técnico-científica).
+- [ ] Intercalada ≤8–12 questões para o fim de quinta, com cola de critérios; sexta só reencontra.
+- [ ] Sessão de qui: ~4 objetivas + 2 abertas curtas.
+
+Sexta de manhã: recordação livre em papel (2–3 itens, um desenhado: perfil vertical da inversão
+térmica), conferida com as colas. Sem app novo.
+
+Regras de conteúdo (do cross-review)
+- Não cobrar: década do volvismo, intervalo exato da 2ª RI, locomotiva de 1825, prensa/navio a vapor.
+  Fordismo 1908 × 1910 é compatível (Modelo T × consolidação), não contradição.
+- Megacidades: "a distribuição muda para países periféricos", nunca "as cidades migram".
+- Pares precisam de pista decisiva (continuidade da mancha, deslocamento diário, moradia coletiva,
+  substituição de moradores por valorização). Centro × encosta não decide cortiço × favela.
+- Aterro controlado: critério seguro = chorume do lixo antigo chega ao lençol; não afirmar que nunca tem manta.
+- Ilha de calor = variação horizontal urbano–rural; inversão = perfil vertical (ar quente sobre frio).
+- Distrator de "resposta genérica" (desigualdade, falta de moradia) nas fechadas.
+- Clássica/planificada/tardia e cercamentos não estão no roteiro da prova: só entram com fonte
+  confirmada por Marco (caderno/livro). Capitalismo global entra com citação.
+- Feedback: uma frase sobre o conceito vizinho mais plausível dentro de `explicacao`.
+
+Versão 2 (depois de 04/12): coluna 30 `formato` + dash/teste juntos; confiança antes do feedback;
+feedback por distrator embaralhado junto; reaprendizagem sucessiva automática; escrita expressiva;
+biblioteca de SVG. Bug pré-existente: `enviar.gs` não lê `questao_id` (USADOS, linha 177), então o
+painel de retenção do dash nunca tem dados.
+Responsável: Claude. Verificação: cross-review + testes acima.
 ## 2026-10-14 — Prova de leitura: A queda dos moais
 - [x] Pesquisar o livro (material de apoio ao professor Brinque-Book/CEDAC e sinopses da editora)
       e escrever artefato curto em dois capítulos: 4 missões (gêneros, personagens, causa,
@@ -25,6 +83,66 @@
 - [ ] Conferir com o livro/caderno se a divisão cobrada inclui divisor decimal (a prova segue
       EF05MA08: divisor natural) e se volume/capacidade entram nesta avaliação.
 - [ ] Após ~3 sessões, calibrar pelos logs (acerto sem apoio por tema).
+
+## 2026-09-15 — Leitura de avaliações escolares fornecidas por Marco
+- [x] Delimitar análise às nove fotos, distinguindo respostas visíveis de notas globais.
+      Responsável: Codex; entrega na conversa e registros de tarefa, sem alterar o aplicativo.
+- [x] Conferir exemplos matemáticos e sintetizar evidências e limites das inferências.
+      Dados individuais e imagens permanecem fora destes registros versionáveis.
+      Análise limitada às páginas disponíveis; aprofundamento depende das respostas restantes.
+
+## 2026-09-11 — Versão 2 da pesquisa de harness, revisão 80/20
+- [x] Reorganizar o artefato por cinco afirmações decisivas, evidência, contraponto e decisão.
+- [x] Incorporar uma rodada de revisão crítica independente e conferir a versão final.
+      Responsável: Codex; `research/ai-harness-transcript-review.md` e registros
+      em `tasks/todo.md` e `tasks/changelog.md`. Reutilizar fontes verificadas,
+      preservar cronologia e links; concluir com lacunas explícitas, sem benchmark.
+      Revisão crítica das cinco afirmações feita em contexto separado, sem a
+      justificativa do autor. Incorporadas condições para mudar cada decisão;
+      nove vídeos preservados e 31 links temporais conferidos contra seus rótulos.
+
+
+## 2026-09-11 — Pesquisa em transcrições e entrevistas sobre harness
+- [x] Acessar transcrições de vídeos e entrevistas e registrar datas, modelos e passagens verificáveis.
+- [x] Consolidar matriz temporal, recomendações e auditoria de fontes em `research/ai-harness-transcript-review.md`.
+      Responsável: Codex; pesquisa independente com subagente, documento e registros
+      em `tasks/todo.md` e `tasks/changelog.md`. Escopo: aprofundar a pesquisa
+      autorizada, sem alterar o harness ou o aplicativo do projeto.
+      Nove transcrições originais exportadas do YouTube; datas e passagens
+      conferidas. Relato dos 80% localizado na entrevista original do YC;
+      documento auditado e links com timestamps verificados. Benchmark local
+      permanece como proposta, não como trabalho pendente desta pesquisa.
+
+## 2026-09-11 — Revisão temporal das práticas de harness
+- [x] Conferir datas dos vídeos e confrontar recomendações com fontes oficiais atuais.
+- [x] Distinguir técnicas complementares, mecanismos superados e adaptações propostas.
+      Responsável: Codex e pesquisa independente; apenas análise na conversa e
+      registros em `tasks/todo.md` e `tasks/changelog.md`, sem implementar mudanças.
+      Datas exibidas pelo YouTube recuperadas das consultas diretas; evolução
+      confrontada com Anthropic e orientação OpenAI de 11/09/2026. Sem benchmark local.
+
+## 2026-09-10 — Pesquisa do canal Maestros da IA
+- [x] Complementar a pesquisa com Gauntlet Loop após indicação de Marco:
+      descrição/capítulos do vídeo `BgXwUTyV0P4` e guia primário de Matt Shumer conferidos.
+- [x] Pesquisar conteúdos públicos sobre arquitetura, contexto, skills e workflow.
+- [x] Conferir fontes e sintetizar práticas aplicáveis, distinguindo atribuição e recomendação.
+      Responsável: Codex; pesquisa com apoio de subagente e registros em
+      `tasks/todo.md` e `tasks/changelog.md`. Entrega na conversa, sem mudança no aplicativo.
+      Descrições e capítulos de três vídeos conferidos no YouTube; material oficial
+      de loops e documentação técnica primária consultados. Transcrições indisponíveis.
+
+## 2026-09-10 — Organização das tarefas no Codex
+- [x] Identificar origem/status das revisões repetidas e organizar a lista preservando o histórico.
+      Seis revisões externas concluídas arquivadas; duas conversas históricas
+      diferenciadas como início/continuação. Conferência: quatro tarefas visíveis.
+      Responsável: Codex; organização da interface e registros desta tarefa.
+      Preservar código, dados, configurações de auditoria e alterações existentes.
+
+## 2026-09-09 — Atualização do comparativo privado de Hugo
+- [x] Ler a nova sessão por intervalos do Sheets e conferir métricas, capítulos e itens repetidos.
+- [x] Acrescentar a sessão ao mesmo HTML temporário e verificar desktop/celular.
+      Responsável: Codex; apenas o arquivo privado externo ao repositório e os
+      registros desta tarefa. Sem mudar o aplicativo, a planilha ou o Pages.
 
 ## 2026-09-08 — Verificação e recuperação do envio de Hugo
 - [x] Conferir a origem por intervalo completo, testar o receptor e investigar envio/fila.
